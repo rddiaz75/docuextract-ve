@@ -13,7 +13,11 @@ import {
 } from './services/aiExtractor';
 import { enrichAddressWithMaps } from './services/mapsEnricher';
 import { normalizeTerritoryMatch } from './utils/venezuelaGeo';
-import { imagesToSinglePdf } from './utils/pdfUtils';
+import {
+  compressImageToPdfUnderLimit,
+  imagesToSinglePdf,
+  MAX_DOC_BYTES,
+} from './utils/pdfUtils';
 import {
   buildExpedienteFolderName,
   buildExpedientePassword,
@@ -150,7 +154,7 @@ export function App() {
       const newDoc: CapturedDocItem = {
         id: `doc-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
         filename: file ? file.name : sample?.filename || 'documento',
-        originalFile: file,
+        originalFile: result.croppedFile || file,
         pdfFile: result.pdfFile,
         sampleId: sample?.id ?? null,
         detectedCategory: result.detectedCategory,
@@ -174,13 +178,14 @@ export function App() {
           ? 'Gemini 3.5 Flash-Lite'
           : 'OpenAI Vision';
 
+      const cropNote = result.wasAutoCropped ? ' · Foto recortada automáticamente' : '';
       if (result.skipExtraction) {
         setStatusMessage(
           `Detectado: ${result.detectedLabel} (${sourceLabel}). No requiere extracción.`
         );
       } else {
         setStatusMessage(
-          `Detectado: ${result.detectedLabel} (${sourceLabel}) en ${result.durationMs} ms.`
+          `Detectado: ${result.detectedLabel} (${sourceLabel}) en ${result.durationMs} ms${cropNote}.`
         );
       }
     } catch (err) {
@@ -205,6 +210,34 @@ export function App() {
       }
       return next;
     });
+  };
+
+  const handleUpdateDocImage = async (docId: string, croppedFile: File) => {
+    const target = documents.find((d) => d.id === docId);
+    if (!target) return;
+
+    let nextPdfFile = target.pdfFile;
+    if (target.detectedCategory === 'rif') {
+      const baseName = croppedFile.name.replace(/\.[^.]+$/, '');
+      nextPdfFile = await compressImageToPdfUnderLimit(
+        croppedFile,
+        `${baseName}_RIF.pdf`,
+        MAX_DOC_BYTES
+      );
+    }
+
+    setDocuments((prev) =>
+      prev.map((d) =>
+        d.id === docId
+          ? { ...d, originalFile: croppedFile, pdfFile: nextPdfFile }
+          : d
+      )
+    );
+    setStatusMessage(
+      `Recorte aplicado a ${target.detectedLabel}${
+        target.detectedCategory === 'rif' ? ' (PDF actualizado)' : ''
+      }.`
+    );
   };
 
   const handleChangeDocTemplate = (docId: string, templateId: string) => {
@@ -451,6 +484,7 @@ export function App() {
             onAddSample={(sample) => processNewDocument(null, sample)}
             onSelectDoc={setActiveDocId}
             onRemoveDoc={handleRemoveDoc}
+            onUpdateDocImage={handleUpdateDocImage}
             onTriggerAddAnother={() => setAskAddAnotherDoc(false)}
             onContinueToPhotos={() => setWorkflowStage('photos')}
           />

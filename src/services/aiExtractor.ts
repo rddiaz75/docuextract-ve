@@ -12,6 +12,7 @@ import {
   compressImageToPdfUnderLimit,
   mockCardToPdf,
 } from '../utils/pdfUtils';
+import { autoCropDocumentImage } from '../utils/imageCropUtils';
 import { enrichAddressWithMaps } from './mapsEnricher';
 
 export function calculateAgeFromBirthDate(birthDateStr: string): string {
@@ -64,6 +65,8 @@ export interface AutoExtractionResult {
   skipExtraction: boolean;
   pdfFile: File | null;
   convertedToPdf: boolean;
+  croppedFile: File | null;
+  wasAutoCropped: boolean;
   source: 'mock' | 'gemini' | 'openai';
   durationMs: number;
 }
@@ -235,9 +238,21 @@ export async function detectAndExtractDocument(
       values = await enrichAddressWithMaps(values, config.googleMapsApiKey);
     }
 
+    let workingFile = file;
+    let wasAutoCropped = false;
+    if (
+      workingFile &&
+      workingFile.type.startsWith('image/') &&
+      (category === 'rif' || category === 'cedula')
+    ) {
+      const croppedRes = await autoCropDocumentImage(workingFile);
+      workingFile = croppedRes.file;
+      wasAutoCropped = croppedRes.wasCropped;
+    }
+
     const { pdfFile, convertedToPdf } = await maybeConvertRifImageToPdf(
       category,
-      file,
+      workingFile,
       sampleId
     );
 
@@ -250,6 +265,8 @@ export async function detectAndExtractDocument(
       skipExtraction,
       pdfFile,
       convertedToPdf,
+      croppedFile: workingFile,
+      wasAutoCropped,
       source: 'mock',
       durationMs: Math.round(performance.now() - startTime),
     };
@@ -396,9 +413,21 @@ export async function detectAndExtractDocument(
     territoryVerified = recheck.verified;
   }
 
+  let workingFile: File | null = file;
+  let wasAutoCropped = false;
+  if (
+    workingFile &&
+    workingFile.type.startsWith('image/') &&
+    (detectedCategory === 'rif' || detectedCategory === 'cedula')
+  ) {
+    const croppedRes = await autoCropDocumentImage(workingFile);
+    workingFile = croppedRes.file;
+    wasAutoCropped = croppedRes.wasCropped;
+  }
+
   const { pdfFile, convertedToPdf } = await maybeConvertRifImageToPdf(
     detectedCategory,
-    file,
+    workingFile,
     sampleId
   );
 
@@ -411,6 +440,8 @@ export async function detectAndExtractDocument(
     skipExtraction,
     pdfFile,
     convertedToPdf,
+    croppedFile: workingFile,
+    wasAutoCropped,
     source: config.provider,
     durationMs: Math.round(performance.now() - startTime),
   };

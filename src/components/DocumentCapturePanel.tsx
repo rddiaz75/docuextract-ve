@@ -3,6 +3,7 @@ import {
   ArrowRight,
   Camera,
   CheckCircle2,
+  Crop,
   FilePlus2,
   FileText,
   Loader2,
@@ -18,6 +19,7 @@ import {
 } from 'lucide-react';
 import { MOCK_SAMPLES } from '../data/mockSamples';
 import { CapturedDocItem, SampleDocument } from '../types';
+import { ImageCropModal } from './ImageCropModal';
 
 interface DocumentCapturePanelProps {
   documents: CapturedDocItem[];
@@ -28,6 +30,7 @@ interface DocumentCapturePanelProps {
   onAddSample: (sample: SampleDocument) => void;
   onSelectDoc: (id: string) => void;
   onRemoveDoc: (id: string) => void;
+  onUpdateDocImage: (id: string, croppedFile: File) => void;
   onTriggerAddAnother: () => void;
   onContinueToPhotos: () => void;
 }
@@ -48,6 +51,7 @@ export function DocumentCapturePanel({
   onAddSample,
   onSelectDoc,
   onRemoveDoc,
+  onUpdateDocImage,
   onTriggerAddAnother,
   onContinueToPhotos,
 }: DocumentCapturePanelProps) {
@@ -62,6 +66,7 @@ export function DocumentCapturePanel({
   const [isDragging, setIsDragging] = useState(false);
   const [isWebcamOpen, setIsWebcamOpen] = useState(false);
   const [webcamError, setWebcamError] = useState<string | null>(null);
+  const [isCropModalOpen, setIsCropModalOpen] = useState(false);
 
   const activeDoc = documents.find((d) => d.id === activeDocId) || null;
 
@@ -441,6 +446,18 @@ export function DocumentCapturePanel({
                 {activeDoc.filename}
               </span>
               <div className="flex items-center gap-1 shrink-0">
+                {activeDoc.originalFile?.type.startsWith('image/') && (
+                  <button
+                    type="button"
+                    onClick={() => setIsCropModalOpen(true)}
+                    title="Recortar foto manualmente"
+                    aria-label="Recortar foto"
+                    className="inline-flex items-center gap-1 px-2 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[11px] font-semibold text-light-primary hover:bg-light-surface-container-high cursor-pointer"
+                  >
+                    <Crop className="w-3.5 h-3.5" />
+                    <span>Recortar</span>
+                  </button>
+                )}
                 <button
                   type="button"
                   onClick={() => setRotation((r) => (r + 90) % 360)}
@@ -519,6 +536,16 @@ export function DocumentCapturePanel({
           </div>
         )}
       </article>
+
+      <ImageCropModal
+        isOpen={isCropModalOpen}
+        file={activeDoc?.originalFile || null}
+        docLabel={activeDoc?.detectedLabel || 'Documento'}
+        onClose={() => setIsCropModalOpen(false)}
+        onApplyCrop={(cropped) => {
+          if (activeDoc) onUpdateDocImage(activeDoc.id, cropped);
+        }}
+      />
     </section>
   );
 }
