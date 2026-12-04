@@ -10,7 +10,7 @@ interface HeaderProps {
 
 const PROVIDER_LABELS: Record<AIProvider, string> = {
   mock: 'Simulación',
-  gemini: 'Gemini 2.5',
+  gemini: 'Gemini 3.5',
   openai: 'OpenAI Vision',
 };
 

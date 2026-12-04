@@ -37,7 +37,7 @@ const ENV_MAPS_KEY = (import.meta.env.VITE_GOOGLE_MAPS_API_KEY || '').trim();
 const DEFAULT_AI_CONFIG: AIConfig = {
   provider: ENV_GEMINI_KEY ? 'gemini' : 'mock',
   apiKey: ENV_GEMINI_KEY,
-  geminiModel: 'gemini-2.5-flash',
+  geminiModel: 'gemini-3.5-flash-lite',
   openaiModel: 'gpt-4o',
   googleMapsApiKey: ENV_MAPS_KEY,
 };
@@ -171,7 +171,7 @@ export function App() {
         result.source === 'mock'
           ? 'Modo Simulación'
           : result.source === 'gemini'
-          ? 'Gemini 2.5 Flash'
+          ? 'Gemini 3.5 Flash-Lite'
           : 'OpenAI Vision';
 
       if (result.skipExtraction) {

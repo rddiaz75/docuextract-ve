@@ -63,7 +63,7 @@ export function AISettingsModal({
               Motor de IA y System Prompt
             </h2>
             <p className="text-[12px] text-light-on-surface-variant">
-              Google Gemini 2.5 Flash, OpenAI Vision o Modo Simulación VE
+              Google Gemini 3.5 Flash-Lite, OpenAI Vision o Modo Simulación VE
             </p>
           </div>
           <button
@@ -88,7 +88,7 @@ export function AISettingsModal({
                 },
                 {
                   id: 'gemini',
-                  title: 'Google Gemini (gemini-2.5-flash)',
+                  title: 'Google Gemini (gemini-3.5-flash-lite)',
                   desc: 'Soporte nativo para imágenes y PDFs con JSON estricto.',
                 },
                 {

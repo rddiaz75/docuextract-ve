@@ -274,7 +274,9 @@ export async function detectAndExtractDocument(
   let rawResponseObj: Record<string, unknown> = {};
 
   if (config.provider === 'gemini') {
-    const model = config.geminiModel || 'gemini-2.5-flash';
+    const rawModel = config.geminiModel || 'gemini-3.5-flash-lite';
+    const model =
+      rawModel === 'gemini-2.5-flash' ? 'gemini-3.5-flash-lite' : rawModel;
     const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(
       config.apiKey.trim()
     )}`;
