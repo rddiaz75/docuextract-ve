@@ -1,0 +1,85 @@
+import { SampleDocument } from '../types';
+
+export const MOCK_SAMPLES: SampleDocument[] = [
+  {
+    id: 'rif',
+    label: 'RIF SENIAT (Foto -> PDF)',
+    templateId: 'rif-seniat',
+    filename: 'Muestra_RIF_SENIAT.jpg',
+    headerBadge: 'SENIAT · REGISTRO DE INFORMACIÓN FISCAL',
+    docId: 'J-40982315-4',
+    docTitle: 'INVERSIONES ANDINA DIGITAL, C.A.',
+    docBody:
+      'AV. FRANCISCO DE MIRANDA, EDIF. PARQUE CRISTAL, TORRE OESTE, PISO 4, OFIC. 4-B, URB. LOS PALOS GRANDES, CARACAS, ZONA POSTAL 1060',
+    isImageSample: true,
+    mockData: {
+      rif: 'J-40982315-4',
+      razon_social: 'INVERSIONES ANDINA DIGITAL, C.A.',
+      domicilio_fiscal:
+        'AV. FRANCISCO DE MIRANDA, EDIF. PARQUE CRISTAL, TORRE OESTE, PISO 4, OFIC. 4-B, URB. LOS PALOS GRANDES, CARACAS, ZONA POSTAL 1060',
+      estado: 'Miranda',
+      municipio: 'Chacao',
+      parroquia: 'Chacao',
+      sector: 'Urb. Los Palos Grandes',
+      av_calle: 'Av. Francisco de Miranda',
+      edificio_casa: 'Edif. Parque Cristal, Torre Oeste',
+      piso: 'Piso 4, Ofic. 4-B',
+      codigo_postal: '1060',
+      punto_referencia: 'Frente al Parque del Este / Estación Metro Miranda',
+      fecha_inscripcion: '14/03/2018',
+      fecha_vencimiento: '14/03/2027',
+    },
+  },
+  {
+    id: 'cedula',
+    label: 'Cédula V/E',
+    templateId: 'cedula-ve',
+    filename: 'Muestra_Cedula_Identidad_VE.jpg',
+    headerBadge: 'REPÚBLICA BOLIVARIANA DE VENEZUELA · SAIME',
+    docId: 'V 24815903',
+    docTitle: 'CARLOS EDUARDO MENDOZA ROJAS',
+    docBody:
+      'FECHA DE NACIMIENTO: 19/08/1994 · ESTADO CIVIL: SOLTERO · FECHA EXPEDICIÓN: 10/05/2021 · VENCE: 10/05/2031',
+    isImageSample: true,
+    mockData: {
+      nacionalidad: 'V',
+      cedula: '24815903',
+      nombres: 'CARLOS EDUARDO',
+      apellidos: 'MENDOZA ROJAS',
+      fecha_nacimiento: '19/08/1994',
+      edad: '32',
+      estado_civil: 'Soltero',
+    },
+  },
+  {
+    id: 'contacto_bancario',
+    label: 'Cuenta / Correo / Teléfono',
+    templateId: 'contacto-bancario',
+    filename: 'Muestra_Cuenta_Contacto.png',
+    headerBadge: 'DATOS BANCARIOS Y DE CONTACTO',
+    docId: '0134-0345-12-3451098765',
+    docTitle: 'BANESCO BANCO UNIVERSAL · CUENTA CORRIENTE',
+    docBody:
+      'CORREO: administracion@andinadigital.com.ve · TELÉFONO: 0414-2894510',
+    isImageSample: true,
+    mockData: {
+      numero_cuenta: '01340345123451098765',
+      banco: 'Banesco',
+      correo: 'administracion@andinadigital.com.ve',
+      telefono: '0414-2894510',
+    },
+  },
+  {
+    id: 'constitutivo',
+    label: 'Documento Constitutivo',
+    templateId: 'documento-constitutivo',
+    filename: 'Muestra_Documento_Constitutivo.pdf',
+    headerBadge: 'REGISTRO MERCANTIL · DOCUMENTO CONSTITUTIVO',
+    docId: 'TOMO 42-A · PROTOCOLO MERCANTIL',
+    docTitle: 'ACTA CONSTITUTIVA Y ESTATUTOS SOCIALES',
+    docBody:
+      'Documento legal adjunto al expediente. No requiere extracción automática de campos.',
+    isImageSample: false,
+    mockData: {},
+  },
+];

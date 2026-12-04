@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  /* Semantic Colors — Warm Cardstock Light */
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  --color-light-primary: #932C17;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #B4432C;
+  --color-light-on-primary-container: #FFE2DC;
+
+  --color-light-secondary: #006A63;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #99EFE5;
+  --color-light-on-secondary-container: #003733;
+
+  --color-light-tertiary: #005869;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #007288;
+  --color-light-on-tertiary-container: #C1EFFF;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FCF9F4;
+  --color-light-on-background: #1C1C19;
+  --color-light-surface: #FCF9F4;
+  --color-light-surface-dim: #DCDAD5;
+  --color-light-surface-bright: #FCF9F4;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F6F3EE;
+  --color-light-surface-container: #F0EDE9;
+  --color-light-surface-container-high: #EBE8E3;
+  --color-light-surface-container-highest: #E5E2DD;
+  --color-light-on-surface: #1C1C19;
+  --color-light-surface-variant: #FCDBD5;
+  --color-light-on-surface-variant: #58423D;
+  --color-light-outline: #8B716C;
+  --color-light-outline-variant: #DFC0B9;
+
+  /* Typography */
+  --font-display: "Space Grotesk", sans-serif;
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-title: "Space Grotesk", sans-serif;
+  --font-body: "Geist", system-ui, -apple-system, sans-serif;
+  --font-label: "Geist", system-ui, -apple-system, sans-serif;
+  --font-mono: "Space Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+}

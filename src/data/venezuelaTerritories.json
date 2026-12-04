@@ -1,0 +1,6775 @@
+{
+  "estados": [
+    {
+      "estado": "Anzoátegui",
+      "municipios": [
+        {
+          "nombre": "Anaco",
+          "capital": "Anaco",
+          "parroquias": [
+            {
+              "nombre": "Anaco",
+              "codigoPostal": "6003"
+            },
+            {
+              "nombre": "San Joaquín",
+              "codigoPostal": "6003"
+            }
+          ]
+        },
+        {
+          "nombre": "Aragua",
+          "capital": "Aragua de Barcelona",
+          "parroquias": [
+            {
+              "nombre": "Aragua de Barcelona",
+              "codigoPostal": "6004"
+            },
+            {
+              "nombre": "Cachipo",
+              "codigoPostal": "6004"
+            }
+          ]
+        },
+        {
+          "nombre": "Diego Bautista Urbaneja",
+          "capital": "Lechería",
+          "parroquias": [
+            {
+              "nombre": "Lechería",
+              "codigoPostal": "6016"
+            },
+            {
+              "nombre": "El Morro",
+              "codigoPostal": "6016"
+            }
+          ]
+        },
+        {
+          "nombre": "Fernando de Peñalver",
+          "capital": "Puerto Píritu",
+          "parroquias": [
+            {
+              "nombre": "Puerto Píritu",
+              "codigoPostal": "6022"
+            },
+            {
+              "nombre": "San Miguel",
+              "codigoPostal": "6022"
+            },
+            {
+              "nombre": "Sucre",
+              "codigoPostal": "6022"
+            }
+          ]
+        },
+        {
+          "nombre": "Francisco del Carmen Carvajal",
+          "capital": "Valle de Guanape",
+          "parroquias": [
+            {
+              "nombre": "Valle de Guanape",
+              "codigoPostal": "6025"
+            },
+            {
+              "nombre": "Santa Bárbara",
+              "codigoPostal": "6025"
+            }
+          ]
+        },
+        {
+          "nombre": "Francisco de Miranda",
+          "capital": "Pariaguán",
+          "parroquias": [
+            {
+              "nombre": "Pariaguán",
+              "codigoPostal": "6052"
+            },
+            {
+              "nombre": "Atapirire",
+              "codigoPostal": "6052"
+            },
+            {
+              "nombre": "Boca del Pao",
+              "codigoPostal": "6052"
+            },
+            {
+              "nombre": "El Pao",
+              "codigoPostal": "6052"
+            },
+            {
+              "nombre": "Múcura",
+              "codigoPostal": "6052"
+            }
+          ]
+        },
+        {
+          "nombre": "Guanta",
+          "capital": "Guanta",
+          "parroquias": [
+            {
+              "nombre": "Guanta",
+              "codigoPostal": "6014"
+            },
+            {
+              "nombre": "Chorrerón",
+              "codigoPostal": "6014"
+            }
+          ]
+        },
+        {
+          "nombre": "Independencia",
+          "capital": "Soledad",
+          "parroquias": [
+            {
+              "nombre": "Soledad",
+              "codigoPostal": "8003"
+            },
+            {
+              "nombre": "Mamo",
+              "codigoPostal": "8003"
+            }
+          ]
+        },
+        {
+          "nombre": "José Gregorio Monagas",
+          "capital": "Mapire",
+          "parroquias": [
+            {
+              "nombre": "Mapire",
+              "codigoPostal": "6050"
+            },
+            {
+              "nombre": "Piar",
+              "codigoPostal": "6050"
+            },
+            {
+              "nombre": "San Diego de Cabrutica",
+              "codigoPostal": "6050"
+            },
+            {
+              "nombre": "Santa Clara",
+              "codigoPostal": "6050"
+            },
+            {
+              "nombre": "Uverito",
+              "codigoPostal": "6050"
+            },
+            {
+              "nombre": "Zuata",
+              "codigoPostal": "6050"
+            }
+          ]
+        },
+        {
+          "nombre": "Juan Antonio Sotillo",
+          "capital": "Puerto La Cruz",
+          "parroquias": [
+            {
+              "nombre": "Puerto La Cruz",
+              "codigoPostal": "6023"
+            },
+            {
+              "nombre": "Pozuelos",
+              "codigoPostal": "6023"
+            }
+          ]
+        },
+        {
+          "nombre": "Juan Manuel Cajigal",
+          "capital": "Onoto",
+          "parroquias": [
+            {
+              "nombre": "Onoto",
+              "codigoPostal": "6020"
+            },
+            {
+              "nombre": "San Pablo",
+              "codigoPostal": "6020"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertad",
+          "capital": "San Mateo",
+          "parroquias": [
+            {
+              "nombre": "San Mateo",
+              "codigoPostal": "6005"
+            },
+            {
+              "nombre": "El Carito",
+              "codigoPostal": "6005"
+            },
+            {
+              "nombre": "Santa Inés",
+              "codigoPostal": "6005"
+            }
+          ]
+        },
+        {
+          "nombre": "Manuel Ezequiel Bruzual",
+          "capital": "Clarines",
+          "parroquias": [
+            {
+              "nombre": "Clarines",
+              "codigoPostal": "6008"
+            },
+            {
+              "nombre": "Guanape",
+              "codigoPostal": "6008"
+            },
+            {
+              "nombre": "Sabana de Uchire",
+              "codigoPostal": "6008"
+            }
+          ]
+        },
+        {
+          "nombre": "Pedro María Freites",
+          "capital": "Cantaura",
+          "parroquias": [
+            {
+              "nombre": "Cantaura",
+              "codigoPostal": "6007"
+            },
+            {
+              "nombre": "Libertador",
+              "codigoPostal": "6007"
+            },
+            {
+              "nombre": "Santa Rosa",
+              "codigoPostal": "6007"
+            },
+            {
+              "nombre": "Urica",
+              "codigoPostal": "6007"
+            }
+          ]
+        },
+        {
+          "nombre": "Píritu",
+          "capital": "Píritu",
+          "parroquias": [
+            {
+              "nombre": "Píritu",
+              "codigoPostal": "6022"
+            },
+            {
+              "nombre": "San Francisco",
+              "codigoPostal": "6022"
+            }
+          ]
+        },
+        {
+          "nombre": "San José de Guanipa",
+          "capital": "San José de Guanipa",
+          "parroquias": [
+            {
+              "nombre": "San José de Guanipa",
+              "codigoPostal": "6054"
+            }
+          ]
+        },
+        {
+          "nombre": "San Juan de Capistrano",
+          "capital": "Boca de Uchire",
+          "parroquias": [
+            {
+              "nombre": "Boca de Uchire",
+              "codigoPostal": "6012"
+            },
+            {
+              "nombre": "Boca de Chávez",
+              "codigoPostal": "6012"
+            }
+          ]
+        },
+        {
+          "nombre": "Santa Ana",
+          "capital": "Santa Ana",
+          "parroquias": [
+            {
+              "nombre": "Santa Ana",
+              "codigoPostal": "6009"
+            },
+            {
+              "nombre": "Pueblo Nuevo",
+              "codigoPostal": "6009"
+            }
+          ]
+        },
+        {
+          "nombre": "Simón Bolívar",
+          "capital": "Barcelona",
+          "parroquias": [
+            {
+              "nombre": "El Carmen",
+              "codigoPostal": "6001"
+            },
+            {
+              "nombre": "San Cristóbal",
+              "codigoPostal": "6001"
+            },
+            {
+              "nombre": "Bergantín",
+              "codigoPostal": "6001"
+            },
+            {
+              "nombre": "Caigua",
+              "codigoPostal": "6001"
+            },
+            {
+              "nombre": "El Pilar",
+              "codigoPostal": "6001"
+            },
+            {
+              "nombre": "Naricual",
+              "codigoPostal": "6001"
+            }
+          ]
+        },
+        {
+          "nombre": "Simón Rodríguez",
+          "capital": "El Tigre",
+          "parroquias": [
+            {
+              "nombre": "Edmundo Barrios",
+              "codigoPostal": "6050"
+            },
+            {
+              "nombre": "Miguel Otero Silva",
+              "codigoPostal": "6050"
+            }
+          ]
+        },
+        {
+          "nombre": "Sir Arthur McGregor",
+          "capital": "El Chaparro",
+          "parroquias": [
+            {
+              "nombre": "El Chaparro",
+              "codigoPostal": "6019"
+            },
+            {
+              "nombre": "Tomás Alfaro Calatrava",
+              "codigoPostal": "6019"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Amazonas",
+      "municipios": [
+        {
+          "nombre": "Alto Orinoco",
+          "capital": "La Esmeralda",
+          "parroquias": [
+            {
+              "nombre": "La Esmeralda",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Huachamacare",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Marawaka",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Mavaka",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Sierra Parima",
+              "codigoPostal": "7101"
+            }
+          ]
+        },
+        {
+          "nombre": "Atabapo",
+          "capital": "San Fernando de Atabapo",
+          "parroquias": [
+            {
+              "nombre": "San Fernando de Atabapo (Atabapo)",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Ucata",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Yapacana",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Caname",
+              "codigoPostal": "7101"
+            }
+          ]
+        },
+        {
+          "nombre": "Atures",
+          "capital": "Puerto Ayacucho",
+          "parroquias": [
+            {
+              "nombre": "Fernando Girón Tovar",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Luis Alberto Gómez",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Parhueña",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Platanillal",
+              "codigoPostal": "7101"
+            }
+          ]
+        },
+        {
+          "nombre": "Autana",
+          "capital": "Isla Ratón",
+          "parroquias": [
+            {
+              "nombre": "Isla Ratón",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Samariapo",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Sipapo",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Munduapo",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Guayapo",
+              "codigoPostal": "7101"
+            }
+          ]
+        },
+        {
+          "nombre": "Manapiare",
+          "capital": "San Juan de Manapiare",
+          "parroquias": [
+            {
+              "nombre": "San Juan de Manapiare (Manapiare)",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Alto Ventuari",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Medio Ventuari",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Bajo Ventuari",
+              "codigoPostal": "7101"
+            }
+          ]
+        },
+        {
+          "nombre": "Maroa",
+          "capital": "Maroa",
+          "parroquias": [
+            {
+              "nombre": "Maroa",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Victorino",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Comunidad",
+              "codigoPostal": "7101"
+            }
+          ]
+        },
+        {
+          "nombre": "Río Negro",
+          "capital": "San Carlos de Río Negro",
+          "parroquias": [
+            {
+              "nombre": "San Carlos de Río Negro",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Solano",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Casiquiare",
+              "codigoPostal": "7101"
+            },
+            {
+              "nombre": "Cocuy",
+              "codigoPostal": "7101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Apure",
+      "municipios": [
+        {
+          "nombre": "Achaguas",
+          "capital": "Achaguas",
+          "parroquias": [
+            {
+              "nombre": "Achaguas",
+              "codigoPostal": "7002"
+            },
+            {
+              "nombre": "Apurito",
+              "codigoPostal": "7002"
+            },
+            {
+              "nombre": "El Yagual",
+              "codigoPostal": "7002"
+            },
+            {
+              "nombre": "Guachara",
+              "codigoPostal": "7002"
+            },
+            {
+              "nombre": "Mucuritas",
+              "codigoPostal": "7002"
+            },
+            {
+              "nombre": "Queseras del Medio",
+              "codigoPostal": "7002"
+            }
+          ]
+        },
+        {
+          "nombre": "Biruaca",
+          "capital": "Biruaca",
+          "parroquias": [
+            {
+              "nombre": "Biruaca",
+              "codigoPostal": "7001"
+            }
+          ]
+        },
+        {
+          "nombre": "Muñoz",
+          "capital": "Bruzual",
+          "parroquias": [
+            {
+              "nombre": "Bruzual",
+              "codigoPostal": "7004"
+            },
+            {
+              "nombre": "Mantecal",
+              "codigoPostal": "7004"
+            },
+            {
+              "nombre": "Quintero",
+              "codigoPostal": "7004"
+            },
+            {
+              "nombre": "Rincón Hondo",
+              "codigoPostal": "7004"
+            },
+            {
+              "nombre": "San Vicente",
+              "codigoPostal": "7004"
+            }
+          ]
+        },
+        {
+          "nombre": "Páez",
+          "capital": "Guasdualito",
+          "parroquias": [
+            {
+              "nombre": "Guasdualito",
+              "codigoPostal": "5063"
+            },
+            {
+              "nombre": "Aramendi",
+              "codigoPostal": "5063"
+            },
+            {
+              "nombre": "El Amparo",
+              "codigoPostal": "5063"
+            },
+            {
+              "nombre": "San Camilo",
+              "codigoPostal": "5063"
+            },
+            {
+              "nombre": "Urdaneta",
+              "codigoPostal": "5063"
+            }
+          ]
+        },
+        {
+          "nombre": "Pedro Camejo",
+          "capital": "San Juan de Payara",
+          "parroquias": [
+            {
+              "nombre": "San Juan de Payara",
+              "codigoPostal": "7005"
+            },
+            {
+              "nombre": "Codazzi",
+              "codigoPostal": "7005"
+            },
+            {
+              "nombre": "Cunaviche",
+              "codigoPostal": "7005"
+            }
+          ]
+        },
+        {
+          "nombre": "Rómulo Gallegos",
+          "capital": "Elorza",
+          "parroquias": [
+            {
+              "nombre": "Elorza",
+              "codigoPostal": "7007"
+            },
+            {
+              "nombre": "La Trinidad",
+              "codigoPostal": "7007"
+            }
+          ]
+        },
+        {
+          "nombre": "San Fernando",
+          "capital": "San Fernando de Apure",
+          "parroquias": [
+            {
+              "nombre": "San Fernando",
+              "codigoPostal": "7001"
+            },
+            {
+              "nombre": "El Recreo",
+              "codigoPostal": "7001"
+            },
+            {
+              "nombre": "Peñalver",
+              "codigoPostal": "7001"
+            },
+            {
+              "nombre": "San Rafael de Atamaica",
+              "codigoPostal": "7001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Aragua",
+      "municipios": [
+        {
+          "nombre": "Bolívar",
+          "capital": "San Mateo",
+          "parroquias": [
+            {
+              "nombre": "San Mateo (Bolívar)",
+              "codigoPostal": "2119"
+            }
+          ]
+        },
+        {
+          "nombre": "Camatagua",
+          "capital": "Camatagua",
+          "parroquias": [
+            {
+              "nombre": "Camatagua",
+              "codigoPostal": "2335"
+            },
+            {
+              "nombre": "Carmen de Cura",
+              "codigoPostal": "2335"
+            }
+          ]
+        },
+        {
+          "nombre": "Francisco Linares Alcántara",
+          "capital": "Santa Rita",
+          "parroquias": [
+            {
+              "nombre": "Santa Rita",
+              "codigoPostal": "2106"
+            },
+            {
+              "nombre": "Francisco de Miranda",
+              "codigoPostal": "2106"
+            },
+            {
+              "nombre": "Monseñor Feliciano González",
+              "codigoPostal": "2106"
+            }
+          ]
+        },
+        {
+          "nombre": "Girardot",
+          "capital": "Maracay",
+          "parroquias": [
+            {
+              "nombre": "Pedro José Ovalles",
+              "codigoPostal": "2103"
+            },
+            {
+              "nombre": "Joaquín Crespo",
+              "codigoPostal": "2103"
+            },
+            {
+              "nombre": "José Casanova Godoy",
+              "codigoPostal": "2103"
+            },
+            {
+              "nombre": "Madre María de San José",
+              "codigoPostal": "2101"
+            },
+            {
+              "nombre": "Andrés Eloy Blanco",
+              "codigoPostal": "2101"
+            },
+            {
+              "nombre": "Los Tacariguas",
+              "codigoPostal": "2104"
+            },
+            {
+              "nombre": "Las Delicias",
+              "codigoPostal": "2102"
+            },
+            {
+              "nombre": "Choroní",
+              "codigoPostal": "2110"
+            }
+          ]
+        },
+        {
+          "nombre": "José Ángel Lamas",
+          "capital": "Santa Cruz",
+          "parroquias": [
+            {
+              "nombre": "Santa Cruz",
+              "codigoPostal": "2123"
+            }
+          ]
+        },
+        {
+          "nombre": "José Félix Ribas",
+          "capital": "La Victoria",
+          "parroquias": [
+            {
+              "nombre": "Juan Vicente Bolívar y Ponte",
+              "codigoPostal": "2121"
+            },
+            {
+              "nombre": "Castor Nieves Ríos",
+              "codigoPostal": "2121"
+            },
+            {
+              "nombre": "Las Guacamayas",
+              "codigoPostal": "2121"
+            },
+            {
+              "nombre": "Pao de Zárate",
+              "codigoPostal": "2121"
+            },
+            {
+              "nombre": "Zuata",
+              "codigoPostal": "2121"
+            }
+          ]
+        },
+        {
+          "nombre": "José Rafael Revenga",
+          "capital": "El Consejo",
+          "parroquias": [
+            {
+              "nombre": "El Consejo (José Rafael Revenga)",
+              "codigoPostal": "2118"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertador",
+          "capital": "Palo Negro",
+          "parroquias": [
+            {
+              "nombre": "Palo Negro",
+              "codigoPostal": "2117"
+            },
+            {
+              "nombre": "San Martín de Porres",
+              "codigoPostal": "2117"
+            }
+          ]
+        },
+        {
+          "nombre": "Mario Briceño Iragorry",
+          "capital": "El Limón",
+          "parroquias": [
+            {
+              "nombre": "El Limón",
+              "codigoPostal": "2105"
+            },
+            {
+              "nombre": "Caña de Azúcar",
+              "codigoPostal": "2105"
+            }
+          ]
+        },
+        {
+          "nombre": "Ocumare de la Costa de Oro",
+          "capital": "Ocumare de la Costa",
+          "parroquias": [
+            {
+              "nombre": "Ocumare de la Costa",
+              "codigoPostal": "2112"
+            }
+          ]
+        },
+        {
+          "nombre": "San Casimiro",
+          "capital": "San Casimiro",
+          "parroquias": [
+            {
+              "nombre": "San Casimiro",
+              "codigoPostal": "2331"
+            },
+            {
+              "nombre": "Güiripa",
+              "codigoPostal": "2331"
+            },
+            {
+              "nombre": "Ollas de Caramacate",
+              "codigoPostal": "2331"
+            },
+            {
+              "nombre": "Valle Morín",
+              "codigoPostal": "2331"
+            }
+          ]
+        },
+        {
+          "nombre": "San Sebastián",
+          "capital": "San Sebastián de los Reyes",
+          "parroquias": [
+            {
+              "nombre": "San Sebastián",
+              "codigoPostal": "2330"
+            }
+          ]
+        },
+        {
+          "nombre": "Santiago Mariño",
+          "capital": "Turmero",
+          "parroquias": [
+            {
+              "nombre": "Turmero",
+              "codigoPostal": "2115"
+            },
+            {
+              "nombre": "Arévalo Aponte",
+              "codigoPostal": "2115"
+            },
+            {
+              "nombre": "Chuao",
+              "codigoPostal": "2115"
+            },
+            {
+              "nombre": "Samán de Güere",
+              "codigoPostal": "2115"
+            },
+            {
+              "nombre": "Alfredo Pacheco Miranda",
+              "codigoPostal": "2115"
+            }
+          ]
+        },
+        {
+          "nombre": "Santos Michelena",
+          "capital": "Las Tejerías",
+          "parroquias": [
+            {
+              "nombre": "Las Tejerías (Santos Michelena)",
+              "codigoPostal": "2116"
+            },
+            {
+              "nombre": "Tiara",
+              "codigoPostal": "2116"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Cagua",
+          "parroquias": [
+            {
+              "nombre": "Cagua",
+              "codigoPostal": "2122"
+            },
+            {
+              "nombre": "Bella Vista",
+              "codigoPostal": "2122"
+            }
+          ]
+        },
+        {
+          "nombre": "Tovar",
+          "capital": "La Colonia Tovar",
+          "parroquias": [
+            {
+              "nombre": "Colonia Tovar (Tovar)",
+              "codigoPostal": "1030"
+            }
+          ]
+        },
+        {
+          "nombre": "Urdaneta",
+          "capital": "Barbacoas",
+          "parroquias": [
+            {
+              "nombre": "Barbacoas (Urdaneta)",
+              "codigoPostal": "2336"
+            },
+            {
+              "nombre": "Las Peñitas",
+              "codigoPostal": "2336"
+            },
+            {
+              "nombre": "San Francisco de Cara",
+              "codigoPostal": "2336"
+            },
+            {
+              "nombre": "Taguay",
+              "codigoPostal": "2336"
+            }
+          ]
+        },
+        {
+          "nombre": "Zamora",
+          "capital": "Villa de Cura",
+          "parroquias": [
+            {
+              "nombre": "Villa de Cura (Zamora)",
+              "codigoPostal": "2126"
+            },
+            {
+              "nombre": "Magdaleno",
+              "codigoPostal": "2126"
+            },
+            {
+              "nombre": "San Francisco de Asís",
+              "codigoPostal": "2126"
+            },
+            {
+              "nombre": "Valles de Tucutunemo",
+              "codigoPostal": "2126"
+            },
+            {
+              "nombre": "Augusto Mijares",
+              "codigoPostal": "2126"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Barinas",
+      "municipios": [
+        {
+          "nombre": "Alberto Arvelo Torrealba",
+          "capital": "Sabaneta",
+          "parroquias": [
+            {
+              "nombre": "Sabaneta",
+              "codigoPostal": "5212"
+            },
+            {
+              "nombre": "Juan Antonio Rodríguez Domínguez",
+              "codigoPostal": "5212"
+            }
+          ]
+        },
+        {
+          "nombre": "Andrés Eloy Blanco",
+          "capital": "El Cantón",
+          "parroquias": [
+            {
+              "nombre": "El Cantón",
+              "codigoPostal": "5062"
+            },
+            {
+              "nombre": "Santa Cruz de Guacas",
+              "codigoPostal": "5062"
+            },
+            {
+              "nombre": "Puerto Vivas",
+              "codigoPostal": "5062"
+            }
+          ]
+        },
+        {
+          "nombre": "Antonio José de Sucre",
+          "capital": "Socopó",
+          "parroquias": [
+            {
+              "nombre": "Ticoporo",
+              "codigoPostal": "5216"
+            },
+            {
+              "nombre": "Nicolás Pulido",
+              "codigoPostal": "5216"
+            },
+            {
+              "nombre": "Andrés Bello",
+              "codigoPostal": "5216"
+            }
+          ]
+        },
+        {
+          "nombre": "Arismendi",
+          "capital": "Arismendi",
+          "parroquias": [
+            {
+              "nombre": "Arismendi",
+              "codigoPostal": "5202"
+            },
+            {
+              "nombre": "Guadarrama",
+              "codigoPostal": "5202"
+            },
+            {
+              "nombre": "La Unión",
+              "codigoPostal": "5202"
+            },
+            {
+              "nombre": "San Antonio",
+              "codigoPostal": "5202"
+            }
+          ]
+        },
+        {
+          "nombre": "Barinas",
+          "capital": "Barinas",
+          "parroquias": [
+            {
+              "nombre": "Barinas",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Alfredo Arvelo Larriva",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "San Silvestre",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Santa Inés",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Santa Lucía",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Torunos",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "El Carmen",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Rómulo Betancourt",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Corazón de Jesús",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Ramón Ignacio Méndez",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Alto Barinas",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Manuel Palacio Fajardo",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Juan Antonio Rodríguez Domínguez",
+              "codigoPostal": "5201"
+            },
+            {
+              "nombre": "Dominga Ortiz de Páez",
+              "codigoPostal": "5201"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "Barinitas",
+          "parroquias": [
+            {
+              "nombre": "Barinitas",
+              "codigoPostal": "5206"
+            },
+            {
+              "nombre": "Altamira de Cáceres",
+              "codigoPostal": "5206"
+            },
+            {
+              "nombre": "Calderas",
+              "codigoPostal": "5206"
+            }
+          ]
+        },
+        {
+          "nombre": "Cruz Paredes",
+          "capital": "Barrancas",
+          "parroquias": [
+            {
+              "nombre": "Barrancas",
+              "codigoPostal": "5205"
+            },
+            {
+              "nombre": "El Socorro",
+              "codigoPostal": "5205"
+            },
+            {
+              "nombre": "Masparrito",
+              "codigoPostal": "5205"
+            }
+          ]
+        },
+        {
+          "nombre": "Ezequiel Zamora",
+          "capital": "Santa Bárbara",
+          "parroquias": [
+            {
+              "nombre": "Santa Bárbara",
+              "codigoPostal": "5210"
+            },
+            {
+              "nombre": "Pedro Briceño Méndez",
+              "codigoPostal": "5210"
+            },
+            {
+              "nombre": "Ramón Ignacio Méndez",
+              "codigoPostal": "5210"
+            },
+            {
+              "nombre": "José Ignacio del Pumar",
+              "codigoPostal": "5210"
+            }
+          ]
+        },
+        {
+          "nombre": "Obispos",
+          "capital": "Obispos",
+          "parroquias": [
+            {
+              "nombre": "Obispos",
+              "codigoPostal": "5211"
+            },
+            {
+              "nombre": "Los Guasimitos",
+              "codigoPostal": "5211"
+            },
+            {
+              "nombre": "El Real",
+              "codigoPostal": "5211"
+            },
+            {
+              "nombre": "La Luz",
+              "codigoPostal": "5211"
+            }
+          ]
+        },
+        {
+          "nombre": "Pedraza",
+          "capital": "Ciudad Bolivia",
+          "parroquias": [
+            {
+              "nombre": "Ciudad Bolivia",
+              "codigoPostal": "5215"
+            },
+            {
+              "nombre": "José Ignacio Briceño",
+              "codigoPostal": "5215"
+            },
+            {
+              "nombre": "José Félix Ribas",
+              "codigoPostal": "5215"
+            },
+            {
+              "nombre": "Páez",
+              "codigoPostal": "5215"
+            }
+          ]
+        },
+        {
+          "nombre": "Rojas",
+          "capital": "Libertad",
+          "parroquias": [
+            {
+              "nombre": "Libertad",
+              "codigoPostal": "5209"
+            },
+            {
+              "nombre": "Dolores",
+              "codigoPostal": "5208"
+            },
+            {
+              "nombre": "Santa Rosa",
+              "codigoPostal": "5209"
+            },
+            {
+              "nombre": "Palacio Fajardo",
+              "codigoPostal": "5209"
+            },
+            {
+              "nombre": "Simón Rodríguez",
+              "codigoPostal": "5209"
+            }
+          ]
+        },
+        {
+          "nombre": "Sosa",
+          "capital": "Ciudad de Nutrias",
+          "parroquias": [
+            {
+              "nombre": "Ciudad de Nutrias",
+              "codigoPostal": "5207"
+            },
+            {
+              "nombre": "El Regalo",
+              "codigoPostal": "5207"
+            },
+            {
+              "nombre": "Puerto de Nutrias",
+              "codigoPostal": "5207"
+            },
+            {
+              "nombre": "Santa Catalina",
+              "codigoPostal": "5207"
+            },
+            {
+              "nombre": "Simón Bolívar",
+              "codigoPostal": "5207"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Bolívar",
+      "municipios": [
+        {
+          "nombre": "Angostura del Orinoco (Heres)",
+          "capital": "Ciudad Bolívar",
+          "parroquias": [
+            {
+              "nombre": "Agua Salada",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "Catedral",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "José Antonio Páez",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "La Sabanita",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "Marhuanta",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "Vista Hermosa",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "Orinoco",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "Panapana",
+              "codigoPostal": "8001"
+            },
+            {
+              "nombre": "Zea",
+              "codigoPostal": "8001"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolivariano Angostura",
+          "capital": "Ciudad Piar",
+          "parroquias": [
+            {
+              "nombre": "Raúl Leoni / Ciudad Piar",
+              "codigoPostal": "8004"
+            },
+            {
+              "nombre": "Barceloneta",
+              "codigoPostal": "8004"
+            },
+            {
+              "nombre": "San Francisco",
+              "codigoPostal": "8004"
+            },
+            {
+              "nombre": "Santa Bárbara",
+              "codigoPostal": "8004"
+            }
+          ]
+        },
+        {
+          "nombre": "Caroní",
+          "capital": "Ciudad Guayana",
+          "parroquias": [
+            {
+              "nombre": "Cachamay",
+              "codigoPostal": "8050"
+            },
+            {
+              "nombre": "Unare",
+              "codigoPostal": "8050"
+            },
+            {
+              "nombre": "Universidad",
+              "codigoPostal": "8050"
+            },
+            {
+              "nombre": "5 de Julio",
+              "codigoPostal": "8050"
+            },
+            {
+              "nombre": "Chirica",
+              "codigoPostal": "8051"
+            },
+            {
+              "nombre": "Dalla Costa",
+              "codigoPostal": "8051"
+            },
+            {
+              "nombre": "Once de Abril",
+              "codigoPostal": "8051"
+            },
+            {
+              "nombre": "Pozo Verde",
+              "codigoPostal": "8051"
+            },
+            {
+              "nombre": "Simón Bolívar",
+              "codigoPostal": "8051"
+            },
+            {
+              "nombre": "Vista al Sol",
+              "codigoPostal": "8051"
+            },
+            {
+              "nombre": "Yocoima",
+              "codigoPostal": "8051"
+            }
+          ]
+        },
+        {
+          "nombre": "Cedeño",
+          "capital": "Caicara del Orinoco",
+          "parroquias": [
+            {
+              "nombre": "Caicara del Orinoco",
+              "codigoPostal": "8007"
+            },
+            {
+              "nombre": "Altagracia",
+              "codigoPostal": "8007"
+            },
+            {
+              "nombre": "Ascensión Farreras",
+              "codigoPostal": "8007"
+            },
+            {
+              "nombre": "Guaniamo",
+              "codigoPostal": "8007"
+            },
+            {
+              "nombre": "La Urbana",
+              "codigoPostal": "8007"
+            },
+            {
+              "nombre": "Pijiguaos",
+              "codigoPostal": "8007"
+            }
+          ]
+        },
+        {
+          "nombre": "El Callao",
+          "capital": "El Callao",
+          "parroquias": [
+            {
+              "nombre": "El Callao",
+              "codigoPostal": "8056"
+            }
+          ]
+        },
+        {
+          "nombre": "Gran Sabana",
+          "capital": "Santa Elena de Uairén",
+          "parroquias": [
+            {
+              "nombre": "Santa Elena de Uairén",
+              "codigoPostal": "8011"
+            },
+            {
+              "nombre": "Ikabarú",
+              "codigoPostal": "8011"
+            }
+          ]
+        },
+        {
+          "nombre": "Padre Pedro Chien",
+          "capital": "El Palmar",
+          "parroquias": [
+            {
+              "nombre": "El Palmar",
+              "codigoPostal": "8055"
+            }
+          ]
+        },
+        {
+          "nombre": "Piar",
+          "capital": "Upata",
+          "parroquias": [
+            {
+              "nombre": "Upata",
+              "codigoPostal": "8052"
+            },
+            {
+              "nombre": "Andrés Eloy Blanco",
+              "codigoPostal": "8052"
+            },
+            {
+              "nombre": "Pedro Cova",
+              "codigoPostal": "8052"
+            }
+          ]
+        },
+        {
+          "nombre": "Roscio",
+          "capital": "Guasipati",
+          "parroquias": [
+            {
+              "nombre": "Guasipati",
+              "codigoPostal": "8053"
+            },
+            {
+              "nombre": "Salom",
+              "codigoPostal": "8053"
+            }
+          ]
+        },
+        {
+          "nombre": "Sifontes",
+          "capital": "Tumeremo",
+          "parroquias": [
+            {
+              "nombre": "Tumeremo",
+              "codigoPostal": "8057"
+            },
+            {
+              "nombre": "Dalla Costa / El Dorado",
+              "codigoPostal": "8058"
+            },
+            {
+              "nombre": "San Isidro",
+              "codigoPostal": "8057"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Maripa",
+          "parroquias": [
+            {
+              "nombre": "Maripa",
+              "codigoPostal": "8006"
+            },
+            {
+              "nombre": "Aripao",
+              "codigoPostal": "8006"
+            },
+            {
+              "nombre": "Guarataro",
+              "codigoPostal": "8006"
+            },
+            {
+              "nombre": "Las Majadas",
+              "codigoPostal": "8006"
+            },
+            {
+              "nombre": "Moitaco",
+              "codigoPostal": "8006"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Carabobo",
+      "municipios": [
+        {
+          "nombre": "Bejuma",
+          "capital": "Bejuma",
+          "parroquias": [
+            {
+              "nombre": "Bejuma",
+              "codigoPostal": "2040"
+            },
+            {
+              "nombre": "Canoabo",
+              "codigoPostal": "2040"
+            },
+            {
+              "nombre": "Simón Bolívar",
+              "codigoPostal": "2044"
+            }
+          ]
+        },
+        {
+          "nombre": "Carlos Arvelo",
+          "capital": "Güigüe",
+          "parroquias": [
+            {
+              "nombre": "Güigüe",
+              "codigoPostal": "2010"
+            },
+            {
+              "nombre": "Belén",
+              "codigoPostal": "2039"
+            },
+            {
+              "nombre": "Tacarigua",
+              "codigoPostal": "2003"
+            }
+          ]
+        },
+        {
+          "nombre": "Diego Ibarra",
+          "capital": "Mariara",
+          "parroquias": [
+            {
+              "nombre": "Mariara",
+              "codigoPostal": "2017"
+            },
+            {
+              "nombre": "Aguas Calientes",
+              "codigoPostal": "2017"
+            }
+          ]
+        },
+        {
+          "nombre": "Guacara",
+          "capital": "Guacara",
+          "parroquias": [
+            {
+              "nombre": "Guacara",
+              "codigoPostal": "2015"
+            },
+            {
+              "nombre": "Ciudad Alianza",
+              "codigoPostal": "2016"
+            },
+            {
+              "nombre": "Yagua",
+              "codigoPostal": "2015"
+            }
+          ]
+        },
+        {
+          "nombre": "Juan José Mora",
+          "capital": "Morón",
+          "parroquias": [
+            {
+              "nombre": "Morón",
+              "codigoPostal": "2051"
+            },
+            {
+              "nombre": "Urama",
+              "codigoPostal": "2051"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertador",
+          "capital": "Tocuyito",
+          "parroquias": [
+            {
+              "nombre": "Tocuyito",
+              "codigoPostal": "2035"
+            },
+            {
+              "nombre": "Independencia",
+              "codigoPostal": "2035"
+            }
+          ]
+        },
+        {
+          "nombre": "Los Guayos",
+          "capital": "Los Guayos",
+          "parroquias": [
+            {
+              "nombre": "Los Guayos",
+              "codigoPostal": "2011"
+            }
+          ]
+        },
+        {
+          "nombre": "Miranda",
+          "capital": "Miranda",
+          "parroquias": [
+            {
+              "nombre": "Miranda",
+              "codigoPostal": "2041"
+            }
+          ]
+        },
+        {
+          "nombre": "Montalbán",
+          "capital": "Montalbán",
+          "parroquias": [
+            {
+              "nombre": "Montalbán",
+              "codigoPostal": "2042"
+            }
+          ]
+        },
+        {
+          "nombre": "Naguanagua",
+          "capital": "Naguanagua",
+          "parroquias": [
+            {
+              "nombre": "Naguanagua",
+              "codigoPostal": "2005"
+            }
+          ]
+        },
+        {
+          "nombre": "Puerto Cabello",
+          "capital": "Puerto Cabello",
+          "parroquias": [
+            {
+              "nombre": "Bartolomé Salom",
+              "codigoPostal": "2050"
+            },
+            {
+              "nombre": "Borburata",
+              "codigoPostal": "2050"
+            },
+            {
+              "nombre": "Democracia",
+              "codigoPostal": "2050"
+            },
+            {
+              "nombre": "Fraternidad",
+              "codigoPostal": "2050"
+            },
+            {
+              "nombre": "Goaigoaza",
+              "codigoPostal": "2050"
+            },
+            {
+              "nombre": "Juan José Flores",
+              "codigoPostal": "2050"
+            },
+            {
+              "nombre": "Patanemo",
+              "codigoPostal": "2050"
+            },
+            {
+              "nombre": "Unión",
+              "codigoPostal": "2050"
+            }
+          ]
+        },
+        {
+          "nombre": "San Diego",
+          "capital": "San Diego",
+          "parroquias": [
+            {
+              "nombre": "San Diego",
+              "codigoPostal": "2006"
+            }
+          ]
+        },
+        {
+          "nombre": "San Joaquín",
+          "capital": "San Joaquín",
+          "parroquias": [
+            {
+              "nombre": "San Joaquín",
+              "codigoPostal": "2018"
+            }
+          ]
+        },
+        {
+          "nombre": "Valencia",
+          "capital": "Valencia",
+          "parroquias": [
+            {
+              "nombre": "Candelaria",
+              "codigoPostal": "2001"
+            },
+            {
+              "nombre": "Catedral",
+              "codigoPostal": "2001"
+            },
+            {
+              "nombre": "El Socorro",
+              "codigoPostal": "2001"
+            },
+            {
+              "nombre": "Miguel Peña",
+              "codigoPostal": "2001"
+            },
+            {
+              "nombre": "Negro Primero",
+              "codigoPostal": "2001"
+            },
+            {
+              "nombre": "Rafael Urdaneta",
+              "codigoPostal": "2003"
+            },
+            {
+              "nombre": "San Blas",
+              "codigoPostal": "2001"
+            },
+            {
+              "nombre": "San José",
+              "codigoPostal": "2001"
+            },
+            {
+              "nombre": "Santa Rosa",
+              "codigoPostal": "2001"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Cojedes",
+      "municipios": [
+        {
+          "nombre": "Anzoátegui",
+          "capital": "Cojedes",
+          "parroquias": [
+            {
+              "nombre": "Cojedes",
+              "codigoPostal": "2202"
+            },
+            {
+              "nombre": "Juan de Mata Suárez",
+              "codigoPostal": "2201"
+            }
+          ]
+        },
+        {
+          "nombre": "Ezequiel Zamora (San Carlos)",
+          "capital": "San Carlos",
+          "parroquias": [
+            {
+              "nombre": "San Carlos de Austria",
+              "codigoPostal": "2201"
+            },
+            {
+              "nombre": "Juan Ángel Bravo",
+              "codigoPostal": "2203"
+            },
+            {
+              "nombre": "Manuel Manrique",
+              "codigoPostal": "2203"
+            }
+          ]
+        },
+        {
+          "nombre": "Girardot",
+          "capital": "El Baúl",
+          "parroquias": [
+            {
+              "nombre": "El Baúl",
+              "codigoPostal": "2213"
+            },
+            {
+              "nombre": "Sucre",
+              "codigoPostal": "2213"
+            }
+          ]
+        },
+        {
+          "nombre": "Lima Blanco",
+          "capital": "Macapo",
+          "parroquias": [
+            {
+              "nombre": "Macapo",
+              "codigoPostal": "2207"
+            },
+            {
+              "nombre": "La Aguadita",
+              "codigoPostal": "2207"
+            }
+          ]
+        },
+        {
+          "nombre": "Pao de San Juan Bautista",
+          "capital": "El Pao",
+          "parroquias": [
+            {
+              "nombre": "El Pao",
+              "codigoPostal": "2214"
+            }
+          ]
+        },
+        {
+          "nombre": "Ricaurte",
+          "capital": "Libertad",
+          "parroquias": [
+            {
+              "nombre": "Libertad de Cojedes",
+              "codigoPostal": "2216"
+            },
+            {
+              "nombre": "El Amparo",
+              "codigoPostal": "2216"
+            }
+          ]
+        },
+        {
+          "nombre": "Rómulo Gallegos",
+          "capital": "Las Vegas",
+          "parroquias": [
+            {
+              "nombre": "Rómulo Gallegos",
+              "codigoPostal": "2204"
+            }
+          ]
+        },
+        {
+          "nombre": "Tinaco",
+          "capital": "Tinaco",
+          "parroquias": [
+            {
+              "nombre": "General en Jefe José Laurencio Silva",
+              "codigoPostal": "2206"
+            }
+          ]
+        },
+        {
+          "nombre": "Tinaquillo",
+          "capital": "Tinaquillo",
+          "parroquias": [
+            {
+              "nombre": "Tinaquillo",
+              "codigoPostal": "2209"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Delta Amacuro",
+      "municipios": [
+        {
+          "nombre": "Antonio Díaz",
+          "capital": "Curiapo",
+          "parroquias": [
+            {
+              "nombre": "Curiapo",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Almirante Luis Brión",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Francisco Aniceto Lugo",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Manuel Renaud",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Padre Barral",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Santos de Abelgas",
+              "codigoPostal": "6401"
+            }
+          ]
+        },
+        {
+          "nombre": "Casacoima",
+          "capital": "Sierra Imataca",
+          "parroquias": [
+            {
+              "nombre": "Imataca",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Cinco de Julio",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Juan Bautista Arismendi",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Manuel Piar",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Rómulo Gallegos",
+              "codigoPostal": "6401"
+            }
+          ]
+        },
+        {
+          "nombre": "Pedernales",
+          "capital": "Pedernales",
+          "parroquias": [
+            {
+              "nombre": "Pedernales",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Luis Beltrán Prieto Figueroa",
+              "codigoPostal": "6401"
+            }
+          ]
+        },
+        {
+          "nombre": "Tucupita",
+          "capital": "Tucupita",
+          "parroquias": [
+            {
+              "nombre": "San José",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "José Vidal Marcano",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Juan Millán",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Leonardo Ruiz Pineda",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Mariscal Antonio José de Sucre",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Monseñor Argimiro García",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "San Rafael",
+              "codigoPostal": "6401"
+            },
+            {
+              "nombre": "Virgen del Valle",
+              "codigoPostal": "6401"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Distrito Capital",
+      "municipios": [
+        {
+          "nombre": "Libertador",
+          "capital": "Caracas",
+          "parroquias": [
+            {
+              "nombre": "23 de Enero",
+              "codigoPostal": "1030"
+            },
+            {
+              "nombre": "Altagracia",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Antímano",
+              "codigoPostal": "1100"
+            },
+            {
+              "nombre": "Candelaria",
+              "codigoPostal": "1011"
+            },
+            {
+              "nombre": "Caricuao",
+              "codigoPostal": "1100"
+            },
+            {
+              "nombre": "Catedral",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Coche",
+              "codigoPostal": "1090"
+            },
+            {
+              "nombre": "El Junquito",
+              "codigoPostal": "1030"
+            },
+            {
+              "nombre": "El Paraíso",
+              "codigoPostal": "1020"
+            },
+            {
+              "nombre": "El Recreo",
+              "codigoPostal": "1050"
+            },
+            {
+              "nombre": "El Valle",
+              "codigoPostal": "1090"
+            },
+            {
+              "nombre": "La Pastora",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "La Vega",
+              "codigoPostal": "1020"
+            },
+            {
+              "nombre": "Macarao",
+              "codigoPostal": "1100"
+            },
+            {
+              "nombre": "San Agustín",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "San Bernardino",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "San José",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "San Juan",
+              "codigoPostal": "1020"
+            },
+            {
+              "nombre": "San Pedro",
+              "codigoPostal": "1040"
+            },
+            {
+              "nombre": "Santa Rosalía",
+              "codigoPostal": "1040"
+            },
+            {
+              "nombre": "Santa Teresa",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Sucre",
+              "codigoPostal": "1030"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Falcón",
+      "municipios": [
+        {
+          "nombre": "Acosta",
+          "capital": "San Juan de los Cayos",
+          "parroquias": [
+            {
+              "nombre": "Capadare",
+              "codigoPostal": "2055"
+            },
+            {
+              "nombre": "La Pastora",
+              "codigoPostal": "2055"
+            },
+            {
+              "nombre": "Libertador",
+              "codigoPostal": "2055"
+            },
+            {
+              "nombre": "San Juan de los Cayos",
+              "codigoPostal": "2055"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "San Luis",
+          "parroquias": [
+            {
+              "nombre": "Aracua",
+              "codigoPostal": "4109"
+            },
+            {
+              "nombre": "La Peña",
+              "codigoPostal": "4109"
+            },
+            {
+              "nombre": "San Luis",
+              "codigoPostal": "4109"
+            }
+          ]
+        },
+        {
+          "nombre": "Buchivacoa",
+          "capital": "Capatárida",
+          "parroquias": [
+            {
+              "nombre": "Bariro",
+              "codigoPostal": "4118"
+            },
+            {
+              "nombre": "Borojó",
+              "codigoPostal": "4118"
+            },
+            {
+              "nombre": "Capatárida",
+              "codigoPostal": "4118"
+            },
+            {
+              "nombre": "Guajiro",
+              "codigoPostal": "4118"
+            },
+            {
+              "nombre": "Seque",
+              "codigoPostal": "4118"
+            },
+            {
+              "nombre": "Zazárida",
+              "codigoPostal": "4118"
+            }
+          ]
+        },
+        {
+          "nombre": "Cacique Manaure",
+          "capital": "Yaracal",
+          "parroquias": [
+            {
+              "nombre": "Yaracal",
+              "codigoPostal": "2059"
+            }
+          ]
+        },
+        {
+          "nombre": "Carirubana",
+          "capital": "Punto Fijo",
+          "parroquias": [
+            {
+              "nombre": "Carirubana",
+              "codigoPostal": "4102"
+            },
+            {
+              "nombre": "Norte",
+              "codigoPostal": "4102"
+            },
+            {
+              "nombre": "Santa Ana",
+              "codigoPostal": "4102"
+            },
+            {
+              "nombre": "Urbana Punta Cardón",
+              "codigoPostal": "4102"
+            }
+          ]
+        },
+        {
+          "nombre": "Colina",
+          "capital": "La Vela de Coro",
+          "parroquias": [
+            {
+              "nombre": "Acurigua",
+              "codigoPostal": "4132"
+            },
+            {
+              "nombre": "Guaibacoa",
+              "codigoPostal": "4132"
+            },
+            {
+              "nombre": "La Vela de Coro",
+              "codigoPostal": "4132"
+            },
+            {
+              "nombre": "Las Calderas",
+              "codigoPostal": "4132"
+            },
+            {
+              "nombre": "Macoruca",
+              "codigoPostal": "4132"
+            }
+          ]
+        },
+        {
+          "nombre": "Dabajuro",
+          "capital": "Dabajuro",
+          "parroquias": [
+            {
+              "nombre": "Dabajuro",
+              "codigoPostal": "4117"
+            }
+          ]
+        },
+        {
+          "nombre": "Democracia",
+          "capital": "Pedregal",
+          "parroquias": [
+            {
+              "nombre": "Agua Clara",
+              "codigoPostal": "4115"
+            },
+            {
+              "nombre": "Avaria",
+              "codigoPostal": "4115"
+            },
+            {
+              "nombre": "Pedregal",
+              "codigoPostal": "4115"
+            },
+            {
+              "nombre": "Piedra Grande",
+              "codigoPostal": "4115"
+            },
+            {
+              "nombre": "Purureche",
+              "codigoPostal": "4115"
+            }
+          ]
+        },
+        {
+          "nombre": "Falcón",
+          "capital": "Pueblo Nuevo",
+          "parroquias": [
+            {
+              "nombre": "Adaure",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "Adícora",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "Baraived",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "Buena Vista",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "El Hato",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "El Vínculo",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "Jadacaquiva",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "Moruy",
+              "codigoPostal": "4151"
+            },
+            {
+              "nombre": "Pueblo Nuevo",
+              "codigoPostal": "4151"
+            }
+          ]
+        },
+        {
+          "nombre": "Federación",
+          "capital": "Churuguara",
+          "parroquias": [
+            {
+              "nombre": "Agua Larga",
+              "codigoPostal": "4112"
+            },
+            {
+              "nombre": "Churuguara",
+              "codigoPostal": "4112"
+            },
+            {
+              "nombre": "El Paují",
+              "codigoPostal": "4112"
+            },
+            {
+              "nombre": "Independencia",
+              "codigoPostal": "4112"
+            },
+            {
+              "nombre": "Mapararí",
+              "codigoPostal": "4112"
+            }
+          ]
+        },
+        {
+          "nombre": "Jacura",
+          "capital": "Jacura",
+          "parroquias": [
+            {
+              "nombre": "Agua Linda",
+              "codigoPostal": "4138"
+            },
+            {
+              "nombre": "Araurima",
+              "codigoPostal": "4138"
+            },
+            {
+              "nombre": "Jacura",
+              "codigoPostal": "4138"
+            }
+          ]
+        },
+        {
+          "nombre": "Los Taques",
+          "capital": "Santa Cruz de Los Taques",
+          "parroquias": [
+            {
+              "nombre": "Judibana",
+              "codigoPostal": "4103"
+            },
+            {
+              "nombre": "Los Taques",
+              "codigoPostal": "4103"
+            }
+          ]
+        },
+        {
+          "nombre": "Mauroa",
+          "capital": "Mene de Mauroa",
+          "parroquias": [
+            {
+              "nombre": "Casigua",
+              "codigoPostal": "4120"
+            },
+            {
+              "nombre": "Mene de Mauroa",
+              "codigoPostal": "4120"
+            },
+            {
+              "nombre": "San Félix",
+              "codigoPostal": "4120"
+            }
+          ]
+        },
+        {
+          "nombre": "Miranda",
+          "capital": "Santa Ana de Coro",
+          "parroquias": [
+            {
+              "nombre": "Guzmán Guillermo",
+              "codigoPostal": "4101"
+            },
+            {
+              "nombre": "Mitare",
+              "codigoPostal": "4101"
+            },
+            {
+              "nombre": "Río Seco",
+              "codigoPostal": "4101"
+            },
+            {
+              "nombre": "Sabaneta",
+              "codigoPostal": "4101"
+            },
+            {
+              "nombre": "San Antonio",
+              "codigoPostal": "4101"
+            },
+            {
+              "nombre": "San Gabriel",
+              "codigoPostal": "4101"
+            },
+            {
+              "nombre": "Santa Ana",
+              "codigoPostal": "4101"
+            }
+          ]
+        },
+        {
+          "nombre": "Monseñor Iturriza",
+          "capital": "Chichiriviche",
+          "parroquias": [
+            {
+              "nombre": "Boca del Tocuyo",
+              "codigoPostal": "2061"
+            },
+            {
+              "nombre": "Chichiriviche",
+              "codigoPostal": "2061"
+            },
+            {
+              "nombre": "Tocuyo de la Costa",
+              "codigoPostal": "2061"
+            }
+          ]
+        },
+        {
+          "nombre": "Palmasola",
+          "capital": "Palmasola",
+          "parroquias": [
+            {
+              "nombre": "Palmasola",
+              "codigoPostal": "2058"
+            }
+          ]
+        },
+        {
+          "nombre": "Petit",
+          "capital": "Cabure",
+          "parroquias": [
+            {
+              "nombre": "Cabure",
+              "codigoPostal": "4110"
+            },
+            {
+              "nombre": "Colina",
+              "codigoPostal": "4110"
+            },
+            {
+              "nombre": "Curimagua",
+              "codigoPostal": "4110"
+            }
+          ]
+        },
+        {
+          "nombre": "Píritu",
+          "capital": "Píritu",
+          "parroquias": [
+            {
+              "nombre": "Píritu",
+              "codigoPostal": "4135"
+            },
+            {
+              "nombre": "San José de la Costa",
+              "codigoPostal": "4135"
+            }
+          ]
+        },
+        {
+          "nombre": "San Francisco",
+          "capital": "Mirimire",
+          "parroquias": [
+            {
+              "nombre": "Mirimire",
+              "codigoPostal": "4139"
+            }
+          ]
+        },
+        {
+          "nombre": "Silva",
+          "capital": "Tucacas",
+          "parroquias": [
+            {
+              "nombre": "Boca de Aroa",
+              "codigoPostal": "2056"
+            },
+            {
+              "nombre": "Tucacas",
+              "codigoPostal": "2055"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "La Cruz de Taratara",
+          "parroquias": [
+            {
+              "nombre": "Pecaya",
+              "codigoPostal": "4108"
+            },
+            {
+              "nombre": "Sucre",
+              "codigoPostal": "4108"
+            }
+          ]
+        },
+        {
+          "nombre": "Tocópero",
+          "capital": "Tocópero",
+          "parroquias": [
+            {
+              "nombre": "Tocópero",
+              "codigoPostal": "4134"
+            }
+          ]
+        },
+        {
+          "nombre": "Unión",
+          "capital": "Santa Cruz de Bucaral",
+          "parroquias": [
+            {
+              "nombre": "El Charal",
+              "codigoPostal": "4113"
+            },
+            {
+              "nombre": "Las Vegas del Tuy",
+              "codigoPostal": "4113"
+            },
+            {
+              "nombre": "Santa Cruz de Bucaral",
+              "codigoPostal": "4113"
+            }
+          ]
+        },
+        {
+          "nombre": "Urumaco",
+          "capital": "Urumaco",
+          "parroquias": [
+            {
+              "nombre": "Bruzual",
+              "codigoPostal": "4116"
+            },
+            {
+              "nombre": "Urumaco",
+              "codigoPostal": "4116"
+            }
+          ]
+        },
+        {
+          "nombre": "Zamora",
+          "capital": "Puerto Cumarebo",
+          "parroquias": [
+            {
+              "nombre": "La Ciénaga",
+              "codigoPostal": "4167"
+            },
+            {
+              "nombre": "La Soledad",
+              "codigoPostal": "4167"
+            },
+            {
+              "nombre": "Pueblo Cumarebo",
+              "codigoPostal": "4167"
+            },
+            {
+              "nombre": "Puerto Cumarebo",
+              "codigoPostal": "4167"
+            },
+            {
+              "nombre": "Zazárida",
+              "codigoPostal": "4167"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Guárico",
+      "municipios": [
+        {
+          "nombre": "Camaguán",
+          "capital": "Camaguán",
+          "parroquias": [
+            {
+              "nombre": "Camaguán",
+              "codigoPostal": "2313"
+            },
+            {
+              "nombre": "Puerto Miranda",
+              "codigoPostal": "2313"
+            },
+            {
+              "nombre": "Uverito",
+              "codigoPostal": "2313"
+            }
+          ]
+        },
+        {
+          "nombre": "Chaguaramas",
+          "capital": "Chaguaramas",
+          "parroquias": [
+            {
+              "nombre": "Chaguaramas",
+              "codigoPostal": "2353"
+            }
+          ]
+        },
+        {
+          "nombre": "El Socorro",
+          "capital": "El Socorro",
+          "parroquias": [
+            {
+              "nombre": "El Socorro",
+              "codigoPostal": "2354"
+            }
+          ]
+        },
+        {
+          "nombre": "Francisco de Miranda",
+          "capital": "Calabozo",
+          "parroquias": [
+            {
+              "nombre": "Calabozo",
+              "codigoPostal": "2312"
+            },
+            {
+              "nombre": "El Calvario",
+              "codigoPostal": "2312"
+            },
+            {
+              "nombre": "El Rastro",
+              "codigoPostal": "2312"
+            },
+            {
+              "nombre": "Guardatinajas",
+              "codigoPostal": "2312"
+            }
+          ]
+        },
+        {
+          "nombre": "José Félix Ribas",
+          "capital": "Tucupido",
+          "parroquias": [
+            {
+              "nombre": "Tucupido",
+              "codigoPostal": "2333"
+            },
+            {
+              "nombre": "San Rafael de Laya",
+              "codigoPostal": "2333"
+            }
+          ]
+        },
+        {
+          "nombre": "José Tadeo Monagas",
+          "capital": "Altagracia de Orituco",
+          "parroquias": [
+            {
+              "nombre": "Altagracia de Orituco",
+              "codigoPostal": "2320"
+            },
+            {
+              "nombre": "Lezama",
+              "codigoPostal": "2320"
+            },
+            {
+              "nombre": "Libertad de Orituco",
+              "codigoPostal": "2320"
+            },
+            {
+              "nombre": "Paso Real de Macaira",
+              "codigoPostal": "2320"
+            },
+            {
+              "nombre": "San Francisco de Macaira",
+              "codigoPostal": "2320"
+            },
+            {
+              "nombre": "San Rafael de Orituco",
+              "codigoPostal": "2320"
+            },
+            {
+              "nombre": "Soublette",
+              "codigoPostal": "2320"
+            }
+          ]
+        },
+        {
+          "nombre": "Juan Germán Roscio",
+          "capital": "San Juan de los Morros",
+          "parroquias": [
+            {
+              "nombre": "San Juan de los Morros",
+              "codigoPostal": "2301"
+            },
+            {
+              "nombre": "Cantagallo",
+              "codigoPostal": "2301"
+            },
+            {
+              "nombre": "Parapara",
+              "codigoPostal": "2301"
+            }
+          ]
+        },
+        {
+          "nombre": "Juan José Rondón",
+          "capital": "Las Mercedes del Llano",
+          "parroquias": [
+            {
+              "nombre": "Las Mercedes",
+              "codigoPostal": "2356"
+            },
+            {
+              "nombre": "Cabruta",
+              "codigoPostal": "2357"
+            },
+            {
+              "nombre": "Santa Rita de Manapire",
+              "codigoPostal": "2356"
+            }
+          ]
+        },
+        {
+          "nombre": "Julián Mellado",
+          "capital": "El Sombrero",
+          "parroquias": [
+            {
+              "nombre": "El Sombrero",
+              "codigoPostal": "2319"
+            },
+            {
+              "nombre": "Sosa",
+              "codigoPostal": "2319"
+            }
+          ]
+        },
+        {
+          "nombre": "Leonardo Infante",
+          "capital": "Valle de la Pascua",
+          "parroquias": [
+            {
+              "nombre": "Valle de la Pascua",
+              "codigoPostal": "2350"
+            },
+            {
+              "nombre": "Espino",
+              "codigoPostal": "2350"
+            }
+          ]
+        },
+        {
+          "nombre": "Ortiz",
+          "capital": "Ortiz",
+          "parroquias": [
+            {
+              "nombre": "Ortiz",
+              "codigoPostal": "2302"
+            },
+            {
+              "nombre": "San Francisco de Tiznados",
+              "codigoPostal": "2302"
+            },
+            {
+              "nombre": "San José de Tiznados",
+              "codigoPostal": "2302"
+            },
+            {
+              "nombre": "San Lorenzo de Tiznados",
+              "codigoPostal": "2302"
+            }
+          ]
+        },
+        {
+          "nombre": "Pedro Zaraza",
+          "capital": "Zaraza",
+          "parroquias": [
+            {
+              "nombre": "Zaraza",
+              "codigoPostal": "2332"
+            },
+            {
+              "nombre": "San José de Unare",
+              "codigoPostal": "2332"
+            }
+          ]
+        },
+        {
+          "nombre": "San Gerónimo de Guayabal",
+          "capital": "Guayabal",
+          "parroquias": [
+            {
+              "nombre": "Guayabal",
+              "codigoPostal": "2314"
+            },
+            {
+              "nombre": "Cazorla",
+              "codigoPostal": "2314"
+            }
+          ]
+        },
+        {
+          "nombre": "San José de Guaribe",
+          "capital": "San José de Guaribe",
+          "parroquias": [
+            {
+              "nombre": "San José de Guaribe",
+              "codigoPostal": "2321"
+            }
+          ]
+        },
+        {
+          "nombre": "Santa María de Ipire",
+          "capital": "Santa María de Ipire",
+          "parroquias": [
+            {
+              "nombre": "Santa María de Ipire",
+              "codigoPostal": "2355"
+            },
+            {
+              "nombre": "Altamira",
+              "codigoPostal": "2355"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "La Guaira",
+      "municipios": [
+        {
+          "nombre": "Vargas",
+          "capital": "La Guaira",
+          "parroquias": [
+            {
+              "nombre": "Caraballeda",
+              "codigoPostal": "1165"
+            },
+            {
+              "nombre": "Carayaca",
+              "codigoPostal": "1166"
+            },
+            {
+              "nombre": "Carlos Soublette",
+              "codigoPostal": "1162"
+            },
+            {
+              "nombre": "Caruao",
+              "codigoPostal": "1167"
+            },
+            {
+              "nombre": "Catia La Mar",
+              "codigoPostal": "1162"
+            },
+            {
+              "nombre": "El Junko",
+              "codigoPostal": "1166"
+            },
+            {
+              "nombre": "La Guaira",
+              "codigoPostal": "1160"
+            },
+            {
+              "nombre": "Macuto",
+              "codigoPostal": "1164"
+            },
+            {
+              "nombre": "Maiquetía",
+              "codigoPostal": "1161"
+            },
+            {
+              "nombre": "Naiguatá",
+              "codigoPostal": "1165"
+            },
+            {
+              "nombre": "Urimare",
+              "codigoPostal": "1162"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Lara",
+      "municipios": [
+        {
+          "nombre": "Andrés Eloy Blanco",
+          "capital": "Sanare",
+          "parroquias": [
+            {
+              "nombre": "Pío Tamayo",
+              "codigoPostal": "3013"
+            },
+            {
+              "nombre": "Quebrada Honda de Guache",
+              "codigoPostal": "3013"
+            },
+            {
+              "nombre": "Yacambú",
+              "codigoPostal": "3013"
+            }
+          ]
+        },
+        {
+          "nombre": "Crespo",
+          "capital": "Duaca",
+          "parroquias": [
+            {
+              "nombre": "Fréitez",
+              "codigoPostal": "3025"
+            },
+            {
+              "nombre": "José María Blanco",
+              "codigoPostal": "3025"
+            }
+          ]
+        },
+        {
+          "nombre": "Iribarren",
+          "capital": "Barquisimeto",
+          "parroquias": [
+            {
+              "nombre": "Aguedo Felipe Alvarado",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "Buena Vista",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "Catedral",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "Concepción",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "El Cují",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "Guerrera Ana Soto (Juan de Villegas)",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "Juárez",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "Santa Rosa",
+              "codigoPostal": "3002"
+            },
+            {
+              "nombre": "Tamaca",
+              "codigoPostal": "3001"
+            },
+            {
+              "nombre": "Unión",
+              "codigoPostal": "3001"
+            }
+          ]
+        },
+        {
+          "nombre": "Jiménez",
+          "capital": "Quíbor",
+          "parroquias": [
+            {
+              "nombre": "Coronel Mariano Peraza",
+              "codigoPostal": "3061"
+            },
+            {
+              "nombre": "Cuara",
+              "codigoPostal": "3061"
+            },
+            {
+              "nombre": "Diego de Lozada",
+              "codigoPostal": "3061"
+            },
+            {
+              "nombre": "José Bernardo Dorante",
+              "codigoPostal": "3061"
+            },
+            {
+              "nombre": "Juan Bautista Rodríguez",
+              "codigoPostal": "3061"
+            },
+            {
+              "nombre": "Paraíso de San José",
+              "codigoPostal": "3061"
+            },
+            {
+              "nombre": "San Miguel",
+              "codigoPostal": "3061"
+            },
+            {
+              "nombre": "Tintorero",
+              "codigoPostal": "3061"
+            }
+          ]
+        },
+        {
+          "nombre": "Morán",
+          "capital": "El Tocuyo",
+          "parroquias": [
+            {
+              "nombre": "Anzoátegui",
+              "codigoPostal": "3018"
+            },
+            {
+              "nombre": "Bolívar",
+              "codigoPostal": "3018"
+            },
+            {
+              "nombre": "Guárico",
+              "codigoPostal": "3018"
+            },
+            {
+              "nombre": "Hilario Luna y Luna",
+              "codigoPostal": "3018"
+            },
+            {
+              "nombre": "Humocaro Alto",
+              "codigoPostal": "3018"
+            },
+            {
+              "nombre": "Humocaro Bajo",
+              "codigoPostal": "3018"
+            },
+            {
+              "nombre": "La Candelaria",
+              "codigoPostal": "3018"
+            },
+            {
+              "nombre": "Morán",
+              "codigoPostal": "3018"
+            }
+          ]
+        },
+        {
+          "nombre": "Palavecino",
+          "capital": "Cabudare",
+          "parroquias": [
+            {
+              "nombre": "Agua Viva",
+              "codigoPostal": "3023"
+            },
+            {
+              "nombre": "Cabudare",
+              "codigoPostal": "3023"
+            },
+            {
+              "nombre": "José Gregorio Bastidas",
+              "codigoPostal": "3023"
+            }
+          ]
+        },
+        {
+          "nombre": "Simón Planas",
+          "capital": "Sarare",
+          "parroquias": [
+            {
+              "nombre": "Buría",
+              "codigoPostal": "3015"
+            },
+            {
+              "nombre": "Gustavo Vegas León",
+              "codigoPostal": "3015"
+            },
+            {
+              "nombre": "Sarare",
+              "codigoPostal": "3015"
+            }
+          ]
+        },
+        {
+          "nombre": "Torres",
+          "capital": "Carora",
+          "parroquias": [
+            {
+              "nombre": "Altagracia",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Antonio Díaz",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Camacaro",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Castañeda",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Cecilio Zubillaga",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Chiquinquirá",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "El Blanco",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Espinoza de los Monteros",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Heriberto Arroyo",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Lara",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Las Mercedes",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Manuel Morillo",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Montaña Verde",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Montes de Oca",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Reyes Vargas",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Torres",
+              "codigoPostal": "3050"
+            },
+            {
+              "nombre": "Trinidad Samuel",
+              "codigoPostal": "3050"
+            }
+          ]
+        },
+        {
+          "nombre": "Urdaneta",
+          "capital": "Siquisique",
+          "parroquias": [
+            {
+              "nombre": "Moroturo",
+              "codigoPostal": "3031"
+            },
+            {
+              "nombre": "San Miguel",
+              "codigoPostal": "3031"
+            },
+            {
+              "nombre": "Siquisique",
+              "codigoPostal": "3031"
+            },
+            {
+              "nombre": "Xaguas",
+              "codigoPostal": "3031"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Mérida",
+      "municipios": [
+        {
+          "nombre": "Alberto Adriani",
+          "capital": "El Vigía",
+          "parroquias": [
+            {
+              "nombre": "Presidente Betancourt",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Presidente Páez",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Presidente Rómulo Gallegos",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Gabriel Picón González",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Héctor Amable Mora",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "José Nucete Sardi",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Pulido Méndez",
+              "codigoPostal": "5145"
+            }
+          ]
+        },
+        {
+          "nombre": "Andrés Bello",
+          "capital": "La Azulita",
+          "parroquias": [
+            {
+              "nombre": "La Azulita",
+              "codigoPostal": "5142"
+            }
+          ]
+        },
+        {
+          "nombre": "Antonio Pinto Salinas",
+          "capital": "Santa Cruz de Mora",
+          "parroquias": [
+            {
+              "nombre": "Santa Cruz de Mora",
+              "codigoPostal": "5143"
+            },
+            {
+              "nombre": "Mesa Bolívar",
+              "codigoPostal": "5143"
+            },
+            {
+              "nombre": "Mesa de Las Palmas",
+              "codigoPostal": "5143"
+            }
+          ]
+        },
+        {
+          "nombre": "Aricagua",
+          "capital": "Aricagua",
+          "parroquias": [
+            {
+              "nombre": "Aricagua",
+              "codigoPostal": "5117"
+            },
+            {
+              "nombre": "San Antonio",
+              "codigoPostal": "5117"
+            }
+          ]
+        },
+        {
+          "nombre": "Arzobispo Chacón",
+          "capital": "Canaguá",
+          "parroquias": [
+            {
+              "nombre": "Canaguá",
+              "codigoPostal": "5121"
+            },
+            {
+              "nombre": "Capurí",
+              "codigoPostal": "5121"
+            },
+            {
+              "nombre": "Chacantá",
+              "codigoPostal": "5121"
+            },
+            {
+              "nombre": "El Molino",
+              "codigoPostal": "5121"
+            },
+            {
+              "nombre": "Guaimaral",
+              "codigoPostal": "5121"
+            },
+            {
+              "nombre": "Mucutuy",
+              "codigoPostal": "5121"
+            },
+            {
+              "nombre": "Mucuchachí",
+              "codigoPostal": "5121"
+            }
+          ]
+        },
+        {
+          "nombre": "Campo Elías",
+          "capital": "Ejido",
+          "parroquias": [
+            {
+              "nombre": "Fernández Peña",
+              "codigoPostal": "5111"
+            },
+            {
+              "nombre": "Matriz",
+              "codigoPostal": "5111"
+            },
+            {
+              "nombre": "Montalbán",
+              "codigoPostal": "5111"
+            },
+            {
+              "nombre": "Acequias",
+              "codigoPostal": "5111"
+            },
+            {
+              "nombre": "Jají",
+              "codigoPostal": "5111"
+            },
+            {
+              "nombre": "La Mesa",
+              "codigoPostal": "5111"
+            },
+            {
+              "nombre": "San José del Sur",
+              "codigoPostal": "5111"
+            }
+          ]
+        },
+        {
+          "nombre": "Caracciolo Parra Olmedo",
+          "capital": "Tucaní",
+          "parroquias": [
+            {
+              "nombre": "Tucaní",
+              "codigoPostal": "5146"
+            },
+            {
+              "nombre": "Florencio Ramírez",
+              "codigoPostal": "5146"
+            }
+          ]
+        },
+        {
+          "nombre": "Cardenal Quintero",
+          "capital": "Santo Domingo",
+          "parroquias": [
+            {
+              "nombre": "Santo Domingo",
+              "codigoPostal": "5131"
+            },
+            {
+              "nombre": "Las Piedras",
+              "codigoPostal": "5131"
+            }
+          ]
+        },
+        {
+          "nombre": "Guaraque",
+          "capital": "Guaraque",
+          "parroquias": [
+            {
+              "nombre": "Guaraque",
+              "codigoPostal": "5141"
+            },
+            {
+              "nombre": "Mesa de Quintero",
+              "codigoPostal": "5141"
+            },
+            {
+              "nombre": "Río Negro",
+              "codigoPostal": "5141"
+            }
+          ]
+        },
+        {
+          "nombre": "Julio César Salas",
+          "capital": "Arapuey",
+          "parroquias": [
+            {
+              "nombre": "Arapuey",
+              "codigoPostal": "5147"
+            },
+            {
+              "nombre": "Palmira",
+              "codigoPostal": "5147"
+            }
+          ]
+        },
+        {
+          "nombre": "Justo Briceño",
+          "capital": "Torondoy",
+          "parroquias": [
+            {
+              "nombre": "Torondoy",
+              "codigoPostal": "5148"
+            },
+            {
+              "nombre": "San Cristóbal de Torondoy",
+              "codigoPostal": "5148"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertador",
+          "capital": "Mérida",
+          "parroquias": [
+            {
+              "nombre": "Antonio Spinetti Dini",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Arias",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Caracciolo Parra Pérez",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Domingo Peña",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "El Llano",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Gonzalo Picón Febres",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Jacinto Plaza",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Juan Rodríguez Suárez",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Lasso de la Vega",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Mariano Picón Salas",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Milla",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Osuna Rodríguez",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Sagrario",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "El Morro",
+              "codigoPostal": "5101"
+            },
+            {
+              "nombre": "Los Nevados",
+              "codigoPostal": "5101"
+            }
+          ]
+        },
+        {
+          "nombre": "Miranda",
+          "capital": "Timotes",
+          "parroquias": [
+            {
+              "nombre": "Timotes",
+              "codigoPostal": "5135"
+            },
+            {
+              "nombre": "Andrés Eloy Blanco",
+              "codigoPostal": "5135"
+            },
+            {
+              "nombre": "La Venta",
+              "codigoPostal": "5135"
+            },
+            {
+              "nombre": "Piñango",
+              "codigoPostal": "5135"
+            }
+          ]
+        },
+        {
+          "nombre": "Obispo Ramos de Lora",
+          "capital": "Santa Elena de Arenales",
+          "parroquias": [
+            {
+              "nombre": "Santa Elena de Arenales",
+              "codigoPostal": "5144"
+            },
+            {
+              "nombre": "Eloy Paredes",
+              "codigoPostal": "5144"
+            },
+            {
+              "nombre": "San Rafael de Alcázar",
+              "codigoPostal": "5144"
+            }
+          ]
+        },
+        {
+          "nombre": "Padre Noguera",
+          "capital": "Santa María de Caparo",
+          "parroquias": [
+            {
+              "nombre": "Santa María de Caparo",
+              "codigoPostal": "5119"
+            }
+          ]
+        },
+        {
+          "nombre": "Pueblo Llano",
+          "capital": "Pueblo Llano",
+          "parroquias": [
+            {
+              "nombre": "Pueblo Llano",
+              "codigoPostal": "5132"
+            }
+          ]
+        },
+        {
+          "nombre": "Rangel",
+          "capital": "Mucuchíes",
+          "parroquias": [
+            {
+              "nombre": "Mucuchíes",
+              "codigoPostal": "5130"
+            },
+            {
+              "nombre": "Cacute",
+              "codigoPostal": "5130"
+            },
+            {
+              "nombre": "La Toma",
+              "codigoPostal": "5130"
+            },
+            {
+              "nombre": "Mucurubá",
+              "codigoPostal": "5130"
+            },
+            {
+              "nombre": "San Rafael",
+              "codigoPostal": "5130"
+            }
+          ]
+        },
+        {
+          "nombre": "Rivas Dávila",
+          "capital": "Bailadores",
+          "parroquias": [
+            {
+              "nombre": "Bailadores",
+              "codigoPostal": "5140"
+            },
+            {
+              "nombre": "Gerónimo Maldonado",
+              "codigoPostal": "5140"
+            }
+          ]
+        },
+        {
+          "nombre": "Santos Marquina",
+          "capital": "Tabay",
+          "parroquias": [
+            {
+              "nombre": "Tabay",
+              "codigoPostal": "5116"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Lagunillas",
+          "parroquias": [
+            {
+              "nombre": "Lagunillas",
+              "codigoPostal": "5113"
+            },
+            {
+              "nombre": "Chiguará",
+              "codigoPostal": "5113"
+            },
+            {
+              "nombre": "Estánquez",
+              "codigoPostal": "5113"
+            },
+            {
+              "nombre": "La Trampa",
+              "codigoPostal": "5113"
+            },
+            {
+              "nombre": "Pueblo Nuevo del Sur",
+              "codigoPostal": "5113"
+            },
+            {
+              "nombre": "San Juan",
+              "codigoPostal": "5113"
+            }
+          ]
+        },
+        {
+          "nombre": "Tovar",
+          "capital": "Tovar",
+          "parroquias": [
+            {
+              "nombre": "El Amparo",
+              "codigoPostal": "5143"
+            },
+            {
+              "nombre": "El Llano",
+              "codigoPostal": "5143"
+            },
+            {
+              "nombre": "San Francisco",
+              "codigoPostal": "5143"
+            },
+            {
+              "nombre": "Tovar",
+              "codigoPostal": "5143"
+            }
+          ]
+        },
+        {
+          "nombre": "Tulio Febres Cordero",
+          "capital": "Nueva Bolivia",
+          "parroquias": [
+            {
+              "nombre": "Nueva Bolivia",
+              "codigoPostal": "5149"
+            },
+            {
+              "nombre": "Independencia",
+              "codigoPostal": "5149"
+            },
+            {
+              "nombre": "María de la Concepción Palacios Blanco",
+              "codigoPostal": "5149"
+            },
+            {
+              "nombre": "Santa Apolonia",
+              "codigoPostal": "5149"
+            }
+          ]
+        },
+        {
+          "nombre": "Zea",
+          "capital": "Zea",
+          "parroquias": [
+            {
+              "nombre": "Zea",
+              "codigoPostal": "5143"
+            },
+            {
+              "nombre": "Caño El Tigre",
+              "codigoPostal": "5143"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Miranda",
+      "municipios": [
+        {
+          "nombre": "Acevedo",
+          "capital": "Caucagua",
+          "parroquias": [
+            {
+              "nombre": "Caucagua",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "Aragüita",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "Arévalo González",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "Capaya",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "El Café",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "Marizapa",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "Panaquire",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "Ribas",
+              "codigoPostal": "1221"
+            }
+          ]
+        },
+        {
+          "nombre": "Andrés Bello",
+          "capital": "San José de Barlovento",
+          "parroquias": [
+            {
+              "nombre": "San José de Barlovento",
+              "codigoPostal": "1226"
+            },
+            {
+              "nombre": "Cumbo",
+              "codigoPostal": "1226"
+            }
+          ]
+        },
+        {
+          "nombre": "Baruta",
+          "capital": "Nuestra Señora del Rosario de Baruta",
+          "parroquias": [
+            {
+              "nombre": "Nuestra Señora del Rosario de Baruta",
+              "codigoPostal": "1080"
+            },
+            {
+              "nombre": "El Cafetal",
+              "codigoPostal": "1061"
+            },
+            {
+              "nombre": "Las Minas de Baruta",
+              "codigoPostal": "1080"
+            }
+          ]
+        },
+        {
+          "nombre": "Brión",
+          "capital": "Higuerote",
+          "parroquias": [
+            {
+              "nombre": "Higuerote",
+              "codigoPostal": "1231"
+            },
+            {
+              "nombre": "Curiepe",
+              "codigoPostal": "1231"
+            },
+            {
+              "nombre": "Tacarigua de Brión",
+              "codigoPostal": "1231"
+            }
+          ]
+        },
+        {
+          "nombre": "Buroz",
+          "capital": "Mamporal",
+          "parroquias": [
+            {
+              "nombre": "Mamporal",
+              "codigoPostal": "1230"
+            }
+          ]
+        },
+        {
+          "nombre": "Carrizal",
+          "capital": "Carrizal",
+          "parroquias": [
+            {
+              "nombre": "Carrizal",
+              "codigoPostal": "1203"
+            }
+          ]
+        },
+        {
+          "nombre": "Chacao",
+          "capital": "Chacao",
+          "parroquias": [
+            {
+              "nombre": "Chacao",
+              "codigoPostal": "1060"
+            }
+          ]
+        },
+        {
+          "nombre": "Cristóbal Rojas",
+          "capital": "Charallave",
+          "parroquias": [
+            {
+              "nombre": "Charallave",
+              "codigoPostal": "1210"
+            },
+            {
+              "nombre": "Las Brisas",
+              "codigoPostal": "1210"
+            }
+          ]
+        },
+        {
+          "nombre": "El Hatillo",
+          "capital": "El Hatillo",
+          "parroquias": [
+            {
+              "nombre": "El Hatillo",
+              "codigoPostal": "1083"
+            }
+          ]
+        },
+        {
+          "nombre": "Guaicaipuro",
+          "capital": "Los Teques",
+          "parroquias": [
+            {
+              "nombre": "Los Teques",
+              "codigoPostal": "1201"
+            },
+            {
+              "nombre": "Altagracia de la Montaña",
+              "codigoPostal": "1201"
+            },
+            {
+              "nombre": "Cecilio Acosta",
+              "codigoPostal": "1201"
+            },
+            {
+              "nombre": "El Jarillo",
+              "codigoPostal": "1201"
+            },
+            {
+              "nombre": "Paracotos",
+              "codigoPostal": "1201"
+            },
+            {
+              "nombre": "San Pedro",
+              "codigoPostal": "1201"
+            },
+            {
+              "nombre": "Tácata",
+              "codigoPostal": "1201"
+            }
+          ]
+        },
+        {
+          "nombre": "Independencia",
+          "capital": "Santa Teresa del Tuy",
+          "parroquias": [
+            {
+              "nombre": "Santa Teresa del Tuy",
+              "codigoPostal": "1215"
+            },
+            {
+              "nombre": "El Cartanal",
+              "codigoPostal": "1215"
+            }
+          ]
+        },
+        {
+          "nombre": "Lander",
+          "capital": "Ocumare del Tuy",
+          "parroquias": [
+            {
+              "nombre": "Ocumare del Tuy",
+              "codigoPostal": "1209"
+            },
+            {
+              "nombre": "La Democracia",
+              "codigoPostal": "1209"
+            },
+            {
+              "nombre": "Santa Bárbara",
+              "codigoPostal": "1209"
+            }
+          ]
+        },
+        {
+          "nombre": "Los Salias",
+          "capital": "San Antonio de los Altos",
+          "parroquias": [
+            {
+              "nombre": "San Antonio de los Altos",
+              "codigoPostal": "1204"
+            }
+          ]
+        },
+        {
+          "nombre": "Páez",
+          "capital": "Río Chico",
+          "parroquias": [
+            {
+              "nombre": "Río Chico",
+              "codigoPostal": "1236"
+            },
+            {
+              "nombre": "El Guapo",
+              "codigoPostal": "1236"
+            },
+            {
+              "nombre": "Tacarigua de la Laguna",
+              "codigoPostal": "1236"
+            },
+            {
+              "nombre": "Paparo",
+              "codigoPostal": "1236"
+            },
+            {
+              "nombre": "San Fernando del Guapo",
+              "codigoPostal": "1236"
+            }
+          ]
+        },
+        {
+          "nombre": "Paz Castillo",
+          "capital": "Santa Lucía",
+          "parroquias": [
+            {
+              "nombre": "Santa Lucía",
+              "codigoPostal": "1214"
+            }
+          ]
+        },
+        {
+          "nombre": "Pedro Gual",
+          "capital": "Cúpira",
+          "parroquias": [
+            {
+              "nombre": "Cúpira",
+              "codigoPostal": "1238"
+            },
+            {
+              "nombre": "Machurucuto",
+              "codigoPostal": "1238"
+            }
+          ]
+        },
+        {
+          "nombre": "Plaza",
+          "capital": "Guarenas",
+          "parroquias": [
+            {
+              "nombre": "Guarenas",
+              "codigoPostal": "1220"
+            }
+          ]
+        },
+        {
+          "nombre": "Simón Bolívar",
+          "capital": "San Francisco de Yare",
+          "parroquias": [
+            {
+              "nombre": "San Francisco de Yare",
+              "codigoPostal": "1212"
+            },
+            {
+              "nombre": "San Antonio de Yare",
+              "codigoPostal": "1212"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Petare",
+          "parroquias": [
+            {
+              "nombre": "Petare",
+              "codigoPostal": "1073"
+            },
+            {
+              "nombre": "Caucagüita",
+              "codigoPostal": "1073"
+            },
+            {
+              "nombre": "Filas de Mariche",
+              "codigoPostal": "1073"
+            },
+            {
+              "nombre": "La Dolorita",
+              "codigoPostal": "1073"
+            },
+            {
+              "nombre": "Leoncio Martínez",
+              "codigoPostal": "1071"
+            }
+          ]
+        },
+        {
+          "nombre": "Urdaneta",
+          "capital": "Cúa",
+          "parroquias": [
+            {
+              "nombre": "Cúa",
+              "codigoPostal": "1211"
+            },
+            {
+              "nombre": "Nueva Cúa",
+              "codigoPostal": "1211"
+            }
+          ]
+        },
+        {
+          "nombre": "Zamora",
+          "capital": "Guatire",
+          "parroquias": [
+            {
+              "nombre": "Guatire",
+              "codigoPostal": "1221"
+            },
+            {
+              "nombre": "Bolívar (Araira)",
+              "codigoPostal": "1222"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Monagas",
+      "municipios": [
+        {
+          "nombre": "Acosta",
+          "capital": "San Antonio de Capayacuar",
+          "parroquias": [
+            {
+              "nombre": "San Antonio de Capayacuar",
+              "codigoPostal": "6208"
+            },
+            {
+              "nombre": "San Francisco",
+              "codigoPostal": "6208"
+            }
+          ]
+        },
+        {
+          "nombre": "Aguasay",
+          "capital": "Aguasay",
+          "parroquias": [
+            {
+              "nombre": "Aguasay",
+              "codigoPostal": "6204"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "Caripito",
+          "parroquias": [
+            {
+              "nombre": "Caripito",
+              "codigoPostal": "6211"
+            }
+          ]
+        },
+        {
+          "nombre": "Caripe",
+          "capital": "Caripe",
+          "parroquias": [
+            {
+              "nombre": "Caripe",
+              "codigoPostal": "6210"
+            },
+            {
+              "nombre": "El Guácharo",
+              "codigoPostal": "6210"
+            },
+            {
+              "nombre": "La Guanota",
+              "codigoPostal": "6210"
+            },
+            {
+              "nombre": "Sabana de Piedra",
+              "codigoPostal": "6210"
+            },
+            {
+              "nombre": "San Agustín",
+              "codigoPostal": "6210"
+            },
+            {
+              "nombre": "Teresén",
+              "codigoPostal": "6210"
+            }
+          ]
+        },
+        {
+          "nombre": "Cedeño",
+          "capital": "Caicara de Maturín",
+          "parroquias": [
+            {
+              "nombre": "Caicara de Maturín",
+              "codigoPostal": "6205"
+            },
+            {
+              "nombre": "Areo",
+              "codigoPostal": "6205"
+            },
+            {
+              "nombre": "San Félix de Cantalicio",
+              "codigoPostal": "6205"
+            },
+            {
+              "nombre": "Viento Fresco",
+              "codigoPostal": "6205"
+            }
+          ]
+        },
+        {
+          "nombre": "Ezequiel Zamora",
+          "capital": "Punta de Mata",
+          "parroquias": [
+            {
+              "nombre": "Punta de Mata",
+              "codigoPostal": "6217"
+            },
+            {
+              "nombre": "El Tejero",
+              "codigoPostal": "6217"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertador",
+          "capital": "Temblador",
+          "parroquias": [
+            {
+              "nombre": "Temblador",
+              "codigoPostal": "6203"
+            },
+            {
+              "nombre": "Chaguaramas",
+              "codigoPostal": "6203"
+            },
+            {
+              "nombre": "Las Alhuacas",
+              "codigoPostal": "6203"
+            },
+            {
+              "nombre": "Tabasca",
+              "codigoPostal": "6203"
+            }
+          ]
+        },
+        {
+          "nombre": "Maturín",
+          "capital": "Maturín",
+          "parroquias": [
+            {
+              "nombre": "Alto de los Godos",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "Boquerón",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "El Corozo",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "El Furrial",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "Jusepín",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "La Pica",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "Las Cocuizas",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "San Simón",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "San Vicente",
+              "codigoPostal": "6201"
+            },
+            {
+              "nombre": "Santa Cruz",
+              "codigoPostal": "6201"
+            }
+          ]
+        },
+        {
+          "nombre": "Piar",
+          "capital": "Aragua de Maturín",
+          "parroquias": [
+            {
+              "nombre": "Aragua de Maturín",
+              "codigoPostal": "6206"
+            },
+            {
+              "nombre": "Aparicio",
+              "codigoPostal": "6206"
+            },
+            {
+              "nombre": "Chaguaramal",
+              "codigoPostal": "6206"
+            },
+            {
+              "nombre": "El Pinto",
+              "codigoPostal": "6206"
+            },
+            {
+              "nombre": "Guanaguana",
+              "codigoPostal": "6206"
+            },
+            {
+              "nombre": "La Toscana",
+              "codigoPostal": "6206"
+            },
+            {
+              "nombre": "Taguaya",
+              "codigoPostal": "6206"
+            }
+          ]
+        },
+        {
+          "nombre": "Punceres",
+          "capital": "Quiriquire",
+          "parroquias": [
+            {
+              "nombre": "Quiriquire",
+              "codigoPostal": "6212"
+            },
+            {
+              "nombre": "Cachipo",
+              "codigoPostal": "6212"
+            }
+          ]
+        },
+        {
+          "nombre": "Santa Bárbara",
+          "capital": "Santa Bárbara",
+          "parroquias": [
+            {
+              "nombre": "Santa Bárbara",
+              "codigoPostal": "6215"
+            },
+            {
+              "nombre": "Morón",
+              "codigoPostal": "6215"
+            }
+          ]
+        },
+        {
+          "nombre": "Sotillo",
+          "capital": "Barrancas del Orinoco",
+          "parroquias": [
+            {
+              "nombre": "Barrancas",
+              "codigoPostal": "6202"
+            },
+            {
+              "nombre": "Los Barrancos de Fajardo",
+              "codigoPostal": "6202"
+            }
+          ]
+        },
+        {
+          "nombre": "Uracoa",
+          "capital": "Uracoa",
+          "parroquias": [
+            {
+              "nombre": "Uracoa",
+              "codigoPostal": "6203"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Nueva Esparta",
+      "municipios": [
+        {
+          "nombre": "Antolín del Campo",
+          "capital": "La Plaza de Paraguachí",
+          "parroquias": [
+            {
+              "nombre": "La Plaza de Paraguachí (Antolín del Campo)",
+              "codigoPostal": "6321"
+            }
+          ]
+        },
+        {
+          "nombre": "Arismendi",
+          "capital": "La Asunción",
+          "parroquias": [
+            {
+              "nombre": "La Asunción (Arismendi)",
+              "codigoPostal": "6311"
+            }
+          ]
+        },
+        {
+          "nombre": "Díaz",
+          "capital": "San Juan Bautista",
+          "parroquias": [
+            {
+              "nombre": "San Juan Bautista",
+              "codigoPostal": "6316"
+            },
+            {
+              "nombre": "Zabala",
+              "codigoPostal": "6316"
+            }
+          ]
+        },
+        {
+          "nombre": "García",
+          "capital": "El Valle del Espíritu Santo",
+          "parroquias": [
+            {
+              "nombre": "El Valle del Espíritu Santo (García)",
+              "codigoPostal": "6308"
+            },
+            {
+              "nombre": "Francisco Fajardo",
+              "codigoPostal": "6308"
+            }
+          ]
+        },
+        {
+          "nombre": "Gómez",
+          "capital": "Santa Ana",
+          "parroquias": [
+            {
+              "nombre": "Santa Ana",
+              "codigoPostal": "6318"
+            },
+            {
+              "nombre": "Bolívar",
+              "codigoPostal": "6318"
+            },
+            {
+              "nombre": "Guevara",
+              "codigoPostal": "6318"
+            },
+            {
+              "nombre": "Matasiete",
+              "codigoPostal": "6318"
+            },
+            {
+              "nombre": "Sucre",
+              "codigoPostal": "6318"
+            }
+          ]
+        },
+        {
+          "nombre": "Maneiro",
+          "capital": "Pampatar",
+          "parroquias": [
+            {
+              "nombre": "Pampatar",
+              "codigoPostal": "6316"
+            },
+            {
+              "nombre": "Aguirre",
+              "codigoPostal": "6316"
+            }
+          ]
+        },
+        {
+          "nombre": "Marcano",
+          "capital": "Juan Griego",
+          "parroquias": [
+            {
+              "nombre": "Juan Griego",
+              "codigoPostal": "6309"
+            },
+            {
+              "nombre": "Adrián",
+              "codigoPostal": "6309"
+            }
+          ]
+        },
+        {
+          "nombre": "Mariño",
+          "capital": "Porlamar",
+          "parroquias": [
+            {
+              "nombre": "Porlamar (Mariño)",
+              "codigoPostal": "6301"
+            }
+          ]
+        },
+        {
+          "nombre": "Península de Macanao",
+          "capital": "Boca del Río",
+          "parroquias": [
+            {
+              "nombre": "Boca del Río",
+              "codigoPostal": "6304"
+            },
+            {
+              "nombre": "San Francisco",
+              "codigoPostal": "6304"
+            }
+          ]
+        },
+        {
+          "nombre": "Tubores",
+          "capital": "Punta de Piedras",
+          "parroquias": [
+            {
+              "nombre": "Punta de Piedras",
+              "codigoPostal": "6315"
+            },
+            {
+              "nombre": "Los Barales",
+              "codigoPostal": "6315"
+            }
+          ]
+        },
+        {
+          "nombre": "Villalba",
+          "capital": "San Pedro de Coche",
+          "parroquias": [
+            {
+              "nombre": "San Pedro de Coche",
+              "codigoPostal": "6320"
+            },
+            {
+              "nombre": "Vicente Fuentes",
+              "codigoPostal": "6320"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Portuguesa",
+      "municipios": [
+        {
+          "nombre": "Agua Blanca",
+          "capital": "Agua Blanca",
+          "parroquias": [
+            {
+              "nombre": "Agua Blanca",
+              "codigoPostal": "3304"
+            }
+          ]
+        },
+        {
+          "nombre": "Araure",
+          "capital": "Araure",
+          "parroquias": [
+            {
+              "nombre": "Araure",
+              "codigoPostal": "3303"
+            },
+            {
+              "nombre": "Río Acarigua",
+              "codigoPostal": "3303"
+            }
+          ]
+        },
+        {
+          "nombre": "Esteller",
+          "capital": "Píritu",
+          "parroquias": [
+            {
+              "nombre": "Píritu",
+              "codigoPostal": "3308"
+            },
+            {
+              "nombre": "Uveral",
+              "codigoPostal": "3308"
+            }
+          ]
+        },
+        {
+          "nombre": "Guanare",
+          "capital": "Guanare",
+          "parroquias": [
+            {
+              "nombre": "Guanare",
+              "codigoPostal": "3350"
+            },
+            {
+              "nombre": "Córdoba",
+              "codigoPostal": "3350"
+            },
+            {
+              "nombre": "San José de la Montaña",
+              "codigoPostal": "3350"
+            },
+            {
+              "nombre": "San Juan de Guanaguanare",
+              "codigoPostal": "3350"
+            },
+            {
+              "nombre": "Virgen de Coromoto",
+              "codigoPostal": "3350"
+            }
+          ]
+        },
+        {
+          "nombre": "Guanarito",
+          "capital": "Guanarito",
+          "parroquias": [
+            {
+              "nombre": "Guanarito",
+              "codigoPostal": "3353"
+            },
+            {
+              "nombre": "Trinidad de la Capilla",
+              "codigoPostal": "3353"
+            },
+            {
+              "nombre": "Divina Pastora",
+              "codigoPostal": "3353"
+            }
+          ]
+        },
+        {
+          "nombre": "Monseñor José Vicente de Unda",
+          "capital": "Paraíso de Chabasquén",
+          "parroquias": [
+            {
+              "nombre": "Paraíso de Chabasquén",
+              "codigoPostal": "3356"
+            },
+            {
+              "nombre": "Peña Blanca",
+              "codigoPostal": "3356"
+            }
+          ]
+        },
+        {
+          "nombre": "Ospino",
+          "capital": "Ospino",
+          "parroquias": [
+            {
+              "nombre": "Ospino",
+              "codigoPostal": "3319"
+            },
+            {
+              "nombre": "Aparición",
+              "codigoPostal": "3319"
+            },
+            {
+              "nombre": "La Estación",
+              "codigoPostal": "3319"
+            }
+          ]
+        },
+        {
+          "nombre": "Páez",
+          "capital": "Acarigua",
+          "parroquias": [
+            {
+              "nombre": "Acarigua",
+              "codigoPostal": "3301"
+            },
+            {
+              "nombre": "Payara",
+              "codigoPostal": "3301"
+            },
+            {
+              "nombre": "Pimpinela",
+              "codigoPostal": "3301"
+            },
+            {
+              "nombre": "Ramón Peraza",
+              "codigoPostal": "3301"
+            }
+          ]
+        },
+        {
+          "nombre": "Papelón",
+          "capital": "Papelón",
+          "parroquias": [
+            {
+              "nombre": "Papelón",
+              "codigoPostal": "3352"
+            },
+            {
+              "nombre": "Caño Delgadito",
+              "codigoPostal": "3352"
+            }
+          ]
+        },
+        {
+          "nombre": "San Genaro de Boconoíto",
+          "capital": "Boconoíto",
+          "parroquias": [
+            {
+              "nombre": "Boconoíto",
+              "codigoPostal": "3351"
+            },
+            {
+              "nombre": "Antolín Tovar",
+              "codigoPostal": "3351"
+            }
+          ]
+        },
+        {
+          "nombre": "San Rafael de Onoto",
+          "capital": "San Rafael de Onoto",
+          "parroquias": [
+            {
+              "nombre": "San Rafael de Onoto",
+              "codigoPostal": "3306"
+            },
+            {
+              "nombre": "Santa Fe",
+              "codigoPostal": "3306"
+            },
+            {
+              "nombre": "Thermo Morles",
+              "codigoPostal": "3306"
+            }
+          ]
+        },
+        {
+          "nombre": "Santa Rosalía",
+          "capital": "El Playón",
+          "parroquias": [
+            {
+              "nombre": "El Playón",
+              "codigoPostal": "3311"
+            },
+            {
+              "nombre": "Florida",
+              "codigoPostal": "3311"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Biscucuy",
+          "parroquias": [
+            {
+              "nombre": "Biscucuy",
+              "codigoPostal": "3355"
+            },
+            {
+              "nombre": "Concepción",
+              "codigoPostal": "3355"
+            },
+            {
+              "nombre": "San Rafael de Palo Alzado",
+              "codigoPostal": "3355"
+            },
+            {
+              "nombre": "Uvencio Antonio Velásquez",
+              "codigoPostal": "3355"
+            },
+            {
+              "nombre": "San José de Saguaz",
+              "codigoPostal": "3355"
+            },
+            {
+              "nombre": "Villa Rosa",
+              "codigoPostal": "3355"
+            }
+          ]
+        },
+        {
+          "nombre": "Turén",
+          "capital": "Villa Bruzual",
+          "parroquias": [
+            {
+              "nombre": "Villa Bruzual",
+              "codigoPostal": "3310"
+            },
+            {
+              "nombre": "Canelones",
+              "codigoPostal": "3310"
+            },
+            {
+              "nombre": "Santa Cruz",
+              "codigoPostal": "3310"
+            },
+            {
+              "nombre": "San Isidro Labrador",
+              "codigoPostal": "3310"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Sucre",
+      "municipios": [
+        {
+          "nombre": "Andrés Eloy Blanco",
+          "capital": "Casanay",
+          "parroquias": [
+            {
+              "nombre": "Mariño",
+              "codigoPostal": "6153"
+            },
+            {
+              "nombre": "Rómulo Gallegos",
+              "codigoPostal": "6153"
+            }
+          ]
+        },
+        {
+          "nombre": "Andrés Mata",
+          "capital": "San José de Aerocuar",
+          "parroquias": [
+            {
+              "nombre": "San José de Aerocuar",
+              "codigoPostal": "6152"
+            },
+            {
+              "nombre": "Tavera Acosta",
+              "codigoPostal": "6152"
+            }
+          ]
+        },
+        {
+          "nombre": "Arismendi",
+          "capital": "Río Caribe",
+          "parroquias": [
+            {
+              "nombre": "Río Caribe",
+              "codigoPostal": "6164"
+            },
+            {
+              "nombre": "Antonio José de Sucre",
+              "codigoPostal": "6164"
+            },
+            {
+              "nombre": "El Morro de Puerto Santo",
+              "codigoPostal": "6164"
+            },
+            {
+              "nombre": "Puerto Santo",
+              "codigoPostal": "6164"
+            },
+            {
+              "nombre": "San Juan de las Galdonas",
+              "codigoPostal": "6164"
+            }
+          ]
+        },
+        {
+          "nombre": "Benítez",
+          "capital": "El Pilar",
+          "parroquias": [
+            {
+              "nombre": "El Pilar",
+              "codigoPostal": "6157"
+            },
+            {
+              "nombre": "El Rincón",
+              "codigoPostal": "6157"
+            },
+            {
+              "nombre": "General Francisco Antonio Vásquez",
+              "codigoPostal": "6157"
+            },
+            {
+              "nombre": "Guaraúnos",
+              "codigoPostal": "6157"
+            },
+            {
+              "nombre": "Tunapuicito",
+              "codigoPostal": "6157"
+            },
+            {
+              "nombre": "Unión",
+              "codigoPostal": "6157"
+            }
+          ]
+        },
+        {
+          "nombre": "Bermúdez",
+          "capital": "Carúpano",
+          "parroquias": [
+            {
+              "nombre": "Santa Catalina",
+              "codigoPostal": "6150"
+            },
+            {
+              "nombre": "Santa Rosa",
+              "codigoPostal": "6150"
+            },
+            {
+              "nombre": "Santa Teresa",
+              "codigoPostal": "6150"
+            },
+            {
+              "nombre": "Bolívar",
+              "codigoPostal": "6150"
+            },
+            {
+              "nombre": "Macarapana",
+              "codigoPostal": "6150"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "Marigüitar",
+          "parroquias": [
+            {
+              "nombre": "Marigüitar",
+              "codigoPostal": "6105"
+            }
+          ]
+        },
+        {
+          "nombre": "Cajigal",
+          "capital": "Yaguaraparo",
+          "parroquias": [
+            {
+              "nombre": "Yaguaraparo",
+              "codigoPostal": "6158"
+            },
+            {
+              "nombre": "El Paujil",
+              "codigoPostal": "6158"
+            },
+            {
+              "nombre": "Libertad",
+              "codigoPostal": "6158"
+            }
+          ]
+        },
+        {
+          "nombre": "Cruz Salmerón Acosta",
+          "capital": "Araya",
+          "parroquias": [
+            {
+              "nombre": "Araya",
+              "codigoPostal": "6103"
+            },
+            {
+              "nombre": "Chacopata",
+              "codigoPostal": "6103"
+            },
+            {
+              "nombre": "Manicuare",
+              "codigoPostal": "6103"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertador",
+          "capital": "Tunapuy",
+          "parroquias": [
+            {
+              "nombre": "Tunapuy",
+              "codigoPostal": "6159"
+            },
+            {
+              "nombre": "Campo Elías",
+              "codigoPostal": "6159"
+            }
+          ]
+        },
+        {
+          "nombre": "Mariño",
+          "capital": "Irapa",
+          "parroquias": [
+            {
+              "nombre": "Irapa",
+              "codigoPostal": "6160"
+            },
+            {
+              "nombre": "Campo Claro",
+              "codigoPostal": "6160"
+            },
+            {
+              "nombre": "Marabal",
+              "codigoPostal": "6160"
+            },
+            {
+              "nombre": "San Antonio de Irapa",
+              "codigoPostal": "6160"
+            },
+            {
+              "nombre": "Soro",
+              "codigoPostal": "6160"
+            }
+          ]
+        },
+        {
+          "nombre": "Mejía",
+          "capital": "San Antonio del Golfo",
+          "parroquias": [
+            {
+              "nombre": "San Antonio del Golfo",
+              "codigoPostal": "6106"
+            }
+          ]
+        },
+        {
+          "nombre": "Montes",
+          "capital": "Cumanacoa",
+          "parroquias": [
+            {
+              "nombre": "Cumanacoa",
+              "codigoPostal": "6108"
+            },
+            {
+              "nombre": "Arenas",
+              "codigoPostal": "6108"
+            },
+            {
+              "nombre": "Aricagua",
+              "codigoPostal": "6108"
+            },
+            {
+              "nombre": "Cocollar",
+              "codigoPostal": "6108"
+            },
+            {
+              "nombre": "San Fernando",
+              "codigoPostal": "6108"
+            },
+            {
+              "nombre": "San Lorenzo",
+              "codigoPostal": "6108"
+            }
+          ]
+        },
+        {
+          "nombre": "Ribero",
+          "capital": "Cariaco",
+          "parroquias": [
+            {
+              "nombre": "Cariaco",
+              "codigoPostal": "6155"
+            },
+            {
+              "nombre": "Catuaro",
+              "codigoPostal": "6155"
+            },
+            {
+              "nombre": "Rendón",
+              "codigoPostal": "6155"
+            },
+            {
+              "nombre": "Santa Cruz",
+              "codigoPostal": "6155"
+            },
+            {
+              "nombre": "Santa María",
+              "codigoPostal": "6155"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Cumaná",
+          "parroquias": [
+            {
+              "nombre": "Altagracia",
+              "codigoPostal": "6101"
+            },
+            {
+              "nombre": "Ayacucho",
+              "codigoPostal": "6101"
+            },
+            {
+              "nombre": "Gran Mariscal",
+              "codigoPostal": "6101"
+            },
+            {
+              "nombre": "Raúl Leoni",
+              "codigoPostal": "6101"
+            },
+            {
+              "nombre": "San Juan",
+              "codigoPostal": "6101"
+            },
+            {
+              "nombre": "Santa Inés",
+              "codigoPostal": "6101"
+            },
+            {
+              "nombre": "Valentín Valiente",
+              "codigoPostal": "6101"
+            }
+          ]
+        },
+        {
+          "nombre": "Valdez",
+          "capital": "Güiria",
+          "parroquias": [
+            {
+              "nombre": "Güiria",
+              "codigoPostal": "6161"
+            },
+            {
+              "nombre": "Bideau",
+              "codigoPostal": "6161"
+            },
+            {
+              "nombre": "Cristóbal Colón",
+              "codigoPostal": "6161"
+            },
+            {
+              "nombre": "Punta de Piedras",
+              "codigoPostal": "6161"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Táchira",
+      "municipios": [
+        {
+          "nombre": "Andrés Bello",
+          "capital": "Cordero",
+          "parroquias": [
+            {
+              "nombre": "Cordero",
+              "codigoPostal": "5014"
+            }
+          ]
+        },
+        {
+          "nombre": "Antonio Rómulo Costa",
+          "capital": "Las Mesas",
+          "parroquias": [
+            {
+              "nombre": "Las Mesas",
+              "codigoPostal": "5021"
+            }
+          ]
+        },
+        {
+          "nombre": "Ayacucho",
+          "capital": "Colón",
+          "parroquias": [
+            {
+              "nombre": "Colón",
+              "codigoPostal": "5024"
+            },
+            {
+              "nombre": "Rivas Berti",
+              "codigoPostal": "5024"
+            },
+            {
+              "nombre": "San Pedro del Río",
+              "codigoPostal": "5024"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "San Antonio del Táchira",
+          "parroquias": [
+            {
+              "nombre": "San Antonio del Táchira",
+              "codigoPostal": "5007"
+            },
+            {
+              "nombre": "Palotal",
+              "codigoPostal": "5007"
+            },
+            {
+              "nombre": "Juan Vicente Gómez",
+              "codigoPostal": "5007"
+            },
+            {
+              "nombre": "Isaías Medina Angarita",
+              "codigoPostal": "5007"
+            }
+          ]
+        },
+        {
+          "nombre": "Cárdenas",
+          "capital": "Táriba",
+          "parroquias": [
+            {
+              "nombre": "Táriba",
+              "codigoPostal": "5017"
+            },
+            {
+              "nombre": "Amenodoro Rangel Lamus",
+              "codigoPostal": "5017"
+            },
+            {
+              "nombre": "La Florida",
+              "codigoPostal": "5017"
+            }
+          ]
+        },
+        {
+          "nombre": "Córdoba",
+          "capital": "Santa Ana del Táchira",
+          "parroquias": [
+            {
+              "nombre": "Santa Ana del Táchira",
+              "codigoPostal": "5005"
+            }
+          ]
+        },
+        {
+          "nombre": "Fernández Feo",
+          "capital": "San Rafael del Piñal",
+          "parroquias": [
+            {
+              "nombre": "San Rafael del Piñal",
+              "codigoPostal": "5039"
+            },
+            {
+              "nombre": "Alberto Adriani",
+              "codigoPostal": "5039"
+            },
+            {
+              "nombre": "Santo Domingo",
+              "codigoPostal": "5039"
+            }
+          ]
+        },
+        {
+          "nombre": "Francisco de Miranda",
+          "capital": "San José de Bolívar",
+          "parroquias": [
+            {
+              "nombre": "San José de Bolívar",
+              "codigoPostal": "5011"
+            }
+          ]
+        },
+        {
+          "nombre": "García de Hevia",
+          "capital": "La Fría",
+          "parroquias": [
+            {
+              "nombre": "La Fría",
+              "codigoPostal": "5020"
+            },
+            {
+              "nombre": "Boca de Grita",
+              "codigoPostal": "5020"
+            },
+            {
+              "nombre": "José Antonio Páez",
+              "codigoPostal": "5020"
+            }
+          ]
+        },
+        {
+          "nombre": "Guásimos",
+          "capital": "Palmira",
+          "parroquias": [
+            {
+              "nombre": "Palmira",
+              "codigoPostal": "5015"
+            }
+          ]
+        },
+        {
+          "nombre": "Independencia",
+          "capital": "Capacho Nuevo",
+          "parroquias": [
+            {
+              "nombre": "Capacho Nuevo",
+              "codigoPostal": "5008"
+            },
+            {
+              "nombre": "Juan Germán Roscio",
+              "codigoPostal": "5008"
+            },
+            {
+              "nombre": "Román Cárdenas",
+              "codigoPostal": "5008"
+            }
+          ]
+        },
+        {
+          "nombre": "Jáuregui",
+          "capital": "La Grita",
+          "parroquias": [
+            {
+              "nombre": "La Grita",
+              "codigoPostal": "5022"
+            },
+            {
+              "nombre": "Emilio Constantino Guerrero",
+              "codigoPostal": "5022"
+            },
+            {
+              "nombre": "Monseñor Miguel Antonio Salas",
+              "codigoPostal": "5022"
+            }
+          ]
+        },
+        {
+          "nombre": "José María Vargas",
+          "capital": "El Cobre",
+          "parroquias": [
+            {
+              "nombre": "El Cobre",
+              "codigoPostal": "5023"
+            }
+          ]
+        },
+        {
+          "nombre": "Junín",
+          "capital": "Rubio",
+          "parroquias": [
+            {
+              "nombre": "Rubio",
+              "codigoPostal": "5030"
+            },
+            {
+              "nombre": "Bramón",
+              "codigoPostal": "5030"
+            },
+            {
+              "nombre": "La Petrólea",
+              "codigoPostal": "5030"
+            },
+            {
+              "nombre": "Quinimarí",
+              "codigoPostal": "5030"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertad",
+          "capital": "Capacho Viejo",
+          "parroquias": [
+            {
+              "nombre": "Capacho Viejo",
+              "codigoPostal": "5009"
+            },
+            {
+              "nombre": "Cipriano Castro",
+              "codigoPostal": "5009"
+            },
+            {
+              "nombre": "Manuel Felipe Rugeles",
+              "codigoPostal": "5009"
+            }
+          ]
+        },
+        {
+          "nombre": "Libertador",
+          "capital": "Abejales",
+          "parroquias": [
+            {
+              "nombre": "Abejales",
+              "codigoPostal": "5036"
+            },
+            {
+              "nombre": "Doradas",
+              "codigoPostal": "5036"
+            },
+            {
+              "nombre": "Emeterio Ochoa",
+              "codigoPostal": "5036"
+            },
+            {
+              "nombre": "San Joaquín de Navay",
+              "codigoPostal": "5037"
+            }
+          ]
+        },
+        {
+          "nombre": "Lobatera",
+          "capital": "Lobatera",
+          "parroquias": [
+            {
+              "nombre": "Lobatera",
+              "codigoPostal": "5026"
+            },
+            {
+              "nombre": "Constitución",
+              "codigoPostal": "5026"
+            }
+          ]
+        },
+        {
+          "nombre": "Michelena",
+          "capital": "Michelena",
+          "parroquias": [
+            {
+              "nombre": "Michelena",
+              "codigoPostal": "5025"
+            }
+          ]
+        },
+        {
+          "nombre": "Panamericano",
+          "capital": "Coloncito",
+          "parroquias": [
+            {
+              "nombre": "Coloncito",
+              "codigoPostal": "5029"
+            },
+            {
+              "nombre": "La Palmita",
+              "codigoPostal": "5029"
+            }
+          ]
+        },
+        {
+          "nombre": "Pedro María Ureña",
+          "capital": "Ureña",
+          "parroquias": [
+            {
+              "nombre": "Ureña",
+              "codigoPostal": "5006"
+            },
+            {
+              "nombre": "Nueva Arcadia",
+              "codigoPostal": "5006"
+            }
+          ]
+        },
+        {
+          "nombre": "Rafael Urdaneta",
+          "capital": "Delicias",
+          "parroquias": [
+            {
+              "nombre": "Delicias",
+              "codigoPostal": "5031"
+            }
+          ]
+        },
+        {
+          "nombre": "Samuel Darío Maldonado",
+          "capital": "La Tendida",
+          "parroquias": [
+            {
+              "nombre": "La Tendida",
+              "codigoPostal": "5028"
+            },
+            {
+              "nombre": "Boconó",
+              "codigoPostal": "5028"
+            },
+            {
+              "nombre": "Hernández",
+              "codigoPostal": "5028"
+            }
+          ]
+        },
+        {
+          "nombre": "San Cristóbal",
+          "capital": "San Cristóbal",
+          "parroquias": [
+            {
+              "nombre": "La Concordia",
+              "codigoPostal": "5001"
+            },
+            {
+              "nombre": "Pedro María Morantes",
+              "codigoPostal": "5001"
+            },
+            {
+              "nombre": "San Juan Bautista",
+              "codigoPostal": "5001"
+            },
+            {
+              "nombre": "San Sebastián",
+              "codigoPostal": "5001"
+            },
+            {
+              "nombre": "Dr. Francisco Romero Lobo",
+              "codigoPostal": "5001"
+            }
+          ]
+        },
+        {
+          "nombre": "San Judas Tadeo",
+          "capital": "Umuquena",
+          "parroquias": [
+            {
+              "nombre": "Umuquena",
+              "codigoPostal": "5028"
+            }
+          ]
+        },
+        {
+          "nombre": "Seboruco",
+          "capital": "Seboruco",
+          "parroquias": [
+            {
+              "nombre": "Seboruco",
+              "codigoPostal": "5021"
+            }
+          ]
+        },
+        {
+          "nombre": "Simón Rodríguez",
+          "capital": "San Simón",
+          "parroquias": [
+            {
+              "nombre": "San Simón",
+              "codigoPostal": "5027"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Queniquea",
+          "parroquias": [
+            {
+              "nombre": "Queniquea",
+              "codigoPostal": "5013"
+            },
+            {
+              "nombre": "Eleazar López Contreras",
+              "codigoPostal": "5013"
+            },
+            {
+              "nombre": "San Pablo",
+              "codigoPostal": "5013"
+            }
+          ]
+        },
+        {
+          "nombre": "Torbes",
+          "capital": "San Josecito",
+          "parroquias": [
+            {
+              "nombre": "San Josecito",
+              "codigoPostal": "5003"
+            }
+          ]
+        },
+        {
+          "nombre": "Uribante",
+          "capital": "Pregonero",
+          "parroquias": [
+            {
+              "nombre": "Pregonero",
+              "codigoPostal": "5035"
+            },
+            {
+              "nombre": "Cárdenas",
+              "codigoPostal": "5035"
+            },
+            {
+              "nombre": "Juan Pablo Peñaloza",
+              "codigoPostal": "5035"
+            },
+            {
+              "nombre": "Potosí",
+              "codigoPostal": "5035"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Trujillo",
+      "municipios": [
+        {
+          "nombre": "Andrés Bello",
+          "capital": "Santa Isabel",
+          "parroquias": [
+            {
+              "nombre": "Araguaney",
+              "codigoPostal": "3145"
+            },
+            {
+              "nombre": "El Jaguito",
+              "codigoPostal": "3145"
+            },
+            {
+              "nombre": "La Esperanza",
+              "codigoPostal": "3145"
+            },
+            {
+              "nombre": "Santa Isabel",
+              "codigoPostal": "3145"
+            }
+          ]
+        },
+        {
+          "nombre": "Boconó",
+          "capital": "Boconó",
+          "parroquias": [
+            {
+              "nombre": "Boconó",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "El Carmen",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "Mosquey",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "Ayacucho",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "Burbusay",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "General Ribas",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "Guaramacal",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "Vega de Guaramacal",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "Monseñor Jáuregui",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "Rafael Rangel",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "San Miguel",
+              "codigoPostal": "3103"
+            },
+            {
+              "nombre": "San José",
+              "codigoPostal": "3103"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "Sabana Grande",
+          "parroquias": [
+            {
+              "nombre": "Sabana Grande",
+              "codigoPostal": "3142"
+            },
+            {
+              "nombre": "Cheregüé",
+              "codigoPostal": "3142"
+            },
+            {
+              "nombre": "Granados",
+              "codigoPostal": "3142"
+            }
+          ]
+        },
+        {
+          "nombre": "Candelaria",
+          "capital": "Chejendé",
+          "parroquias": [
+            {
+              "nombre": "Arnoldo Gabaldón",
+              "codigoPostal": "3121"
+            },
+            {
+              "nombre": "Bolivia",
+              "codigoPostal": "3121"
+            },
+            {
+              "nombre": "Carrillo",
+              "codigoPostal": "3121"
+            },
+            {
+              "nombre": "Cegarra",
+              "codigoPostal": "3121"
+            },
+            {
+              "nombre": "Chejendé",
+              "codigoPostal": "3121"
+            },
+            {
+              "nombre": "Manuel Salvador Ulloa",
+              "codigoPostal": "3121"
+            },
+            {
+              "nombre": "San José",
+              "codigoPostal": "3121"
+            }
+          ]
+        },
+        {
+          "nombre": "Carache",
+          "capital": "Carache",
+          "parroquias": [
+            {
+              "nombre": "Carache",
+              "codigoPostal": "3123"
+            },
+            {
+              "nombre": "La Concepción",
+              "codigoPostal": "3123"
+            },
+            {
+              "nombre": "Cuicas",
+              "codigoPostal": "3123"
+            },
+            {
+              "nombre": "Panamericana",
+              "codigoPostal": "3123"
+            },
+            {
+              "nombre": "Santa Cruz",
+              "codigoPostal": "3123"
+            }
+          ]
+        },
+        {
+          "nombre": "Escuque",
+          "capital": "Escuque",
+          "parroquias": [
+            {
+              "nombre": "Escuque",
+              "codigoPostal": "3105"
+            },
+            {
+              "nombre": "La Unión",
+              "codigoPostal": "3105"
+            },
+            {
+              "nombre": "Santa Rita",
+              "codigoPostal": "3105"
+            },
+            {
+              "nombre": "Sabana Libre",
+              "codigoPostal": "3105"
+            }
+          ]
+        },
+        {
+          "nombre": "José Felipe Márquez Cañizalez",
+          "capital": "El Paradero",
+          "parroquias": [
+            {
+              "nombre": "El Socorro",
+              "codigoPostal": "3124"
+            },
+            {
+              "nombre": "Los Caprichos",
+              "codigoPostal": "3124"
+            },
+            {
+              "nombre": "Antonio José de Sucre",
+              "codigoPostal": "3124"
+            }
+          ]
+        },
+        {
+          "nombre": "Juan Vicente Campo Elías",
+          "capital": "Campo Elías",
+          "parroquias": [
+            {
+              "nombre": "Campo Elías",
+              "codigoPostal": "3104"
+            },
+            {
+              "nombre": "Arnoldo Gabaldón",
+              "codigoPostal": "3104"
+            }
+          ]
+        },
+        {
+          "nombre": "La Ceiba",
+          "capital": "Santa Apolonia",
+          "parroquias": [
+            {
+              "nombre": "Santa Apolonia",
+              "codigoPostal": "3146"
+            },
+            {
+              "nombre": "El Progreso",
+              "codigoPostal": "3146"
+            },
+            {
+              "nombre": "La Ceiba",
+              "codigoPostal": "3146"
+            },
+            {
+              "nombre": "Tres de Febrero",
+              "codigoPostal": "3146"
+            }
+          ]
+        },
+        {
+          "nombre": "Miranda",
+          "capital": "El Dividive",
+          "parroquias": [
+            {
+              "nombre": "El Dividive",
+              "codigoPostal": "3141"
+            },
+            {
+              "nombre": "Agua Santa",
+              "codigoPostal": "3141"
+            },
+            {
+              "nombre": "Agua Caliente",
+              "codigoPostal": "3141"
+            },
+            {
+              "nombre": "El Cenizo",
+              "codigoPostal": "3141"
+            },
+            {
+              "nombre": "Valerita",
+              "codigoPostal": "3141"
+            }
+          ]
+        },
+        {
+          "nombre": "Monte Carmelo",
+          "capital": "Monte Carmelo",
+          "parroquias": [
+            {
+              "nombre": "Monte Carmelo",
+              "codigoPostal": "3148"
+            },
+            {
+              "nombre": "Buena Vista",
+              "codigoPostal": "3148"
+            },
+            {
+              "nombre": "Santa María del Horcón",
+              "codigoPostal": "3148"
+            }
+          ]
+        },
+        {
+          "nombre": "Motatán",
+          "capital": "Motatán",
+          "parroquias": [
+            {
+              "nombre": "Motatán",
+              "codigoPostal": "3108"
+            },
+            {
+              "nombre": "El Baño",
+              "codigoPostal": "3108"
+            },
+            {
+              "nombre": "Jalisco",
+              "codigoPostal": "3108"
+            }
+          ]
+        },
+        {
+          "nombre": "Pampán",
+          "capital": "Pampán",
+          "parroquias": [
+            {
+              "nombre": "Pampán",
+              "codigoPostal": "3152"
+            },
+            {
+              "nombre": "Flor de Patria",
+              "codigoPostal": "3152"
+            },
+            {
+              "nombre": "La Paz",
+              "codigoPostal": "3152"
+            },
+            {
+              "nombre": "Santa Ana",
+              "codigoPostal": "3152"
+            }
+          ]
+        },
+        {
+          "nombre": "Pampanito",
+          "capital": "Pampanito",
+          "parroquias": [
+            {
+              "nombre": "Pampanito",
+              "codigoPostal": "3151"
+            },
+            {
+              "nombre": "La Concepción",
+              "codigoPostal": "3151"
+            },
+            {
+              "nombre": "Pampanito II",
+              "codigoPostal": "3151"
+            }
+          ]
+        },
+        {
+          "nombre": "Rafael Rangel",
+          "capital": "Betijoque",
+          "parroquias": [
+            {
+              "nombre": "Betijoque",
+              "codigoPostal": "3140"
+            },
+            {
+              "nombre": "José Gregorio Hernández",
+              "codigoPostal": "3140"
+            },
+            {
+              "nombre": "La Pueblita",
+              "codigoPostal": "3140"
+            },
+            {
+              "nombre": "Los Cedros",
+              "codigoPostal": "3140"
+            }
+          ]
+        },
+        {
+          "nombre": "San Rafael de Carvajal",
+          "capital": "Carvajal",
+          "parroquias": [
+            {
+              "nombre": "Carvajal",
+              "codigoPostal": "3102"
+            },
+            {
+              "nombre": "Campo Alegre",
+              "codigoPostal": "3102"
+            },
+            {
+              "nombre": "Antonio Nicolás Briceño",
+              "codigoPostal": "3102"
+            },
+            {
+              "nombre": "José Leonardo Suárez",
+              "codigoPostal": "3102"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Sabana de Mendoza",
+          "parroquias": [
+            {
+              "nombre": "Sabana de Mendoza",
+              "codigoPostal": "3144"
+            },
+            {
+              "nombre": "Junín",
+              "codigoPostal": "3144"
+            },
+            {
+              "nombre": "Valmore Rodríguez",
+              "codigoPostal": "3144"
+            },
+            {
+              "nombre": "El Paraíso",
+              "codigoPostal": "3144"
+            }
+          ]
+        },
+        {
+          "nombre": "Trujillo",
+          "capital": "Trujillo",
+          "parroquias": [
+            {
+              "nombre": "Andrés Linares",
+              "codigoPostal": "3150"
+            },
+            {
+              "nombre": "Chiquinquirá",
+              "codigoPostal": "3150"
+            },
+            {
+              "nombre": "Cristóbal Mendoza",
+              "codigoPostal": "3150"
+            },
+            {
+              "nombre": "Cruz Carrillo",
+              "codigoPostal": "3150"
+            },
+            {
+              "nombre": "Matriz",
+              "codigoPostal": "3150"
+            },
+            {
+              "nombre": "Monseñor Carrillo",
+              "codigoPostal": "3150"
+            },
+            {
+              "nombre": "Tres Esquinas",
+              "codigoPostal": "3150"
+            }
+          ]
+        },
+        {
+          "nombre": "Urdaneta",
+          "capital": "La Quebrada",
+          "parroquias": [
+            {
+              "nombre": "Cabimbú",
+              "codigoPostal": "3114"
+            },
+            {
+              "nombre": "Jajó",
+              "codigoPostal": "3114"
+            },
+            {
+              "nombre": "La Mesa de Esnujaque",
+              "codigoPostal": "3114"
+            },
+            {
+              "nombre": "Santiago",
+              "codigoPostal": "3114"
+            },
+            {
+              "nombre": "Tuñame",
+              "codigoPostal": "3114"
+            },
+            {
+              "nombre": "La Quebrada",
+              "codigoPostal": "3114"
+            }
+          ]
+        },
+        {
+          "nombre": "Valera",
+          "capital": "Valera",
+          "parroquias": [
+            {
+              "nombre": "Juan Ignacio Montilla",
+              "codigoPostal": "3101"
+            },
+            {
+              "nombre": "La Beatriz",
+              "codigoPostal": "3101"
+            },
+            {
+              "nombre": "La Puerta",
+              "codigoPostal": "3101"
+            },
+            {
+              "nombre": "Mendoza del Valle de Momboy",
+              "codigoPostal": "3101"
+            },
+            {
+              "nombre": "Mercedes Díaz",
+              "codigoPostal": "3101"
+            },
+            {
+              "nombre": "San Luis",
+              "codigoPostal": "3101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Yaracuy",
+      "municipios": [
+        {
+          "nombre": "Arístides Bastidas",
+          "capital": "San Pablo",
+          "parroquias": [
+            {
+              "nombre": "San Pablo (Arístides Bastidas)",
+              "codigoPostal": "3203"
+            }
+          ]
+        },
+        {
+          "nombre": "Bolívar",
+          "capital": "Aroa",
+          "parroquias": [
+            {
+              "nombre": "Aroa (Bolívar)",
+              "codigoPostal": "3207"
+            }
+          ]
+        },
+        {
+          "nombre": "Bruzual",
+          "capital": "Chivacoa",
+          "parroquias": [
+            {
+              "nombre": "Chivacoa",
+              "codigoPostal": "3202"
+            },
+            {
+              "nombre": "Campo Elías",
+              "codigoPostal": "3202"
+            }
+          ]
+        },
+        {
+          "nombre": "Cocorote",
+          "capital": "Cocorote",
+          "parroquias": [
+            {
+              "nombre": "Cocorote",
+              "codigoPostal": "3201"
+            }
+          ]
+        },
+        {
+          "nombre": "Independencia",
+          "capital": "Independencia",
+          "parroquias": [
+            {
+              "nombre": "Independencia",
+              "codigoPostal": "3201"
+            }
+          ]
+        },
+        {
+          "nombre": "José Antonio Páez",
+          "capital": "Sabana de Parra",
+          "parroquias": [
+            {
+              "nombre": "Sabana de Parra (José Antonio Páez)",
+              "codigoPostal": "3204"
+            }
+          ]
+        },
+        {
+          "nombre": "La Trinidad",
+          "capital": "Boraure",
+          "parroquias": [
+            {
+              "nombre": "Boraure (La Trinidad)",
+              "codigoPostal": "3204"
+            }
+          ]
+        },
+        {
+          "nombre": "Manuel Monge",
+          "capital": "Yumare",
+          "parroquias": [
+            {
+              "nombre": "Yumare (Manuel Monge)",
+              "codigoPostal": "3208"
+            }
+          ]
+        },
+        {
+          "nombre": "Nirgua",
+          "capital": "Nirgua",
+          "parroquias": [
+            {
+              "nombre": "Nirgua",
+              "codigoPostal": "3205"
+            },
+            {
+              "nombre": "Salom",
+              "codigoPostal": "3205"
+            },
+            {
+              "nombre": "Temerla",
+              "codigoPostal": "3205"
+            }
+          ]
+        },
+        {
+          "nombre": "Peña",
+          "capital": "Yaritagua",
+          "parroquias": [
+            {
+              "nombre": "Yaritagua",
+              "codigoPostal": "3206"
+            },
+            {
+              "nombre": "San Andrés",
+              "codigoPostal": "3206"
+            }
+          ]
+        },
+        {
+          "nombre": "San Felipe",
+          "capital": "San Felipe",
+          "parroquias": [
+            {
+              "nombre": "San Felipe",
+              "codigoPostal": "3201"
+            },
+            {
+              "nombre": "Albarico",
+              "codigoPostal": "3201"
+            },
+            {
+              "nombre": "San Javier",
+              "codigoPostal": "3201"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Guama",
+          "parroquias": [
+            {
+              "nombre": "Guama (Sucre)",
+              "codigoPostal": "3203"
+            }
+          ]
+        },
+        {
+          "nombre": "Urachiche",
+          "capital": "Urachiche",
+          "parroquias": [
+            {
+              "nombre": "Urachiche",
+              "codigoPostal": "3212"
+            }
+          ]
+        },
+        {
+          "nombre": "Veroes",
+          "capital": "Farriar",
+          "parroquias": [
+            {
+              "nombre": "Farriar",
+              "codigoPostal": "3209"
+            },
+            {
+              "nombre": "El Guayabo",
+              "codigoPostal": "3209"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Zulia",
+      "municipios": [
+        {
+          "nombre": "Almirante Padilla",
+          "capital": "El Toro",
+          "parroquias": [
+            {
+              "nombre": "Isla de Toas",
+              "codigoPostal": "4046"
+            },
+            {
+              "nombre": "Monagas",
+              "codigoPostal": "4046"
+            }
+          ]
+        },
+        {
+          "nombre": "Baralt",
+          "capital": "San Timoteo",
+          "parroquias": [
+            {
+              "nombre": "San Timoteo",
+              "codigoPostal": "4017"
+            },
+            {
+              "nombre": "General Urdaneta",
+              "codigoPostal": "4017"
+            },
+            {
+              "nombre": "Libertador",
+              "codigoPostal": "4015"
+            },
+            {
+              "nombre": "Marcelino Briceño",
+              "codigoPostal": "4017"
+            },
+            {
+              "nombre": "Nuevo",
+              "codigoPostal": "4017"
+            },
+            {
+              "nombre": "Manuel Guanipa Matos",
+              "codigoPostal": "4017"
+            }
+          ]
+        },
+        {
+          "nombre": "Cabimas",
+          "capital": "Cabimas",
+          "parroquias": [
+            {
+              "nombre": "Ambrosio",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "Carmen Herrera",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "La Rosa",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "Germán Ríos Linares",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "San Benito",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "Rómulo Betancourt",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "Jorge Hernández",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "Punta Gorda",
+              "codigoPostal": "4013"
+            },
+            {
+              "nombre": "Arístides Calvani",
+              "codigoPostal": "4013"
+            }
+          ]
+        },
+        {
+          "nombre": "Catatumbo",
+          "capital": "Encontrados",
+          "parroquias": [
+            {
+              "nombre": "Encontrados",
+              "codigoPostal": "5146"
+            },
+            {
+              "nombre": "Udón Pérez",
+              "codigoPostal": "5146"
+            }
+          ]
+        },
+        {
+          "nombre": "Colón",
+          "capital": "San Carlos del Zulia",
+          "parroquias": [
+            {
+              "nombre": "San Carlos del Zulia",
+              "codigoPostal": "5147"
+            },
+            {
+              "nombre": "Moralito",
+              "codigoPostal": "5147"
+            },
+            {
+              "nombre": "Santa Bárbara",
+              "codigoPostal": "5147"
+            },
+            {
+              "nombre": "Santa Cruz del Zulia",
+              "codigoPostal": "5147"
+            },
+            {
+              "nombre": "Urribarrí",
+              "codigoPostal": "5147"
+            }
+          ]
+        },
+        {
+          "nombre": "Francisco Javier Pulgar",
+          "capital": "Pueblo Nuevo-El Chivo",
+          "parroquias": [
+            {
+              "nombre": "Simón Rodríguez",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Carlos Quevedo",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Francisco Javier Pulgar",
+              "codigoPostal": "5145"
+            },
+            {
+              "nombre": "Agustín Codazzi",
+              "codigoPostal": "5145"
+            }
+          ]
+        },
+        {
+          "nombre": "Guajira",
+          "capital": "Sinamaica",
+          "parroquias": [
+            {
+              "nombre": "Sinamaica",
+              "codigoPostal": "4045"
+            },
+            {
+              "nombre": "Alta Guajira",
+              "codigoPostal": "4045"
+            },
+            {
+              "nombre": "Elías Sánchez Rubio",
+              "codigoPostal": "4045"
+            },
+            {
+              "nombre": "Guajira",
+              "codigoPostal": "4045"
+            }
+          ]
+        },
+        {
+          "nombre": "Jesús Enrique Lossada",
+          "capital": "La Concepción",
+          "parroquias": [
+            {
+              "nombre": "La Concepción",
+              "codigoPostal": "4031"
+            },
+            {
+              "nombre": "San José",
+              "codigoPostal": "4031"
+            },
+            {
+              "nombre": "Mariano Parra León",
+              "codigoPostal": "4031"
+            },
+            {
+              "nombre": "José Ramón Yépez",
+              "codigoPostal": "4031"
+            }
+          ]
+        },
+        {
+          "nombre": "Jesús María Semprún",
+          "capital": "Casigua-El Cubo",
+          "parroquias": [
+            {
+              "nombre": "Jesús María Semprún",
+              "codigoPostal": "5148"
+            },
+            {
+              "nombre": "Barí",
+              "codigoPostal": "5148"
+            }
+          ]
+        },
+        {
+          "nombre": "La Cañada de Urdaneta",
+          "capital": "Concepción",
+          "parroquias": [
+            {
+              "nombre": "Concepción",
+              "codigoPostal": "4042"
+            },
+            {
+              "nombre": "Andrés Bello",
+              "codigoPostal": "4042"
+            },
+            {
+              "nombre": "Chiquinquirá",
+              "codigoPostal": "4042"
+            },
+            {
+              "nombre": "El Carmelo",
+              "codigoPostal": "4042"
+            },
+            {
+              "nombre": "Potreritos",
+              "codigoPostal": "4042"
+            }
+          ]
+        },
+        {
+          "nombre": "Lagunillas",
+          "capital": "Ciudad Ojeda",
+          "parroquias": [
+            {
+              "nombre": "Libertad",
+              "codigoPostal": "4019"
+            },
+            {
+              "nombre": "Alonso de Ojeda",
+              "codigoPostal": "4019"
+            },
+            {
+              "nombre": "Venezuela",
+              "codigoPostal": "4019"
+            },
+            {
+              "nombre": "Eleazar López Contreras",
+              "codigoPostal": "4019"
+            },
+            {
+              "nombre": "Campo Lara",
+              "codigoPostal": "4019"
+            },
+            {
+              "nombre": "El Danto",
+              "codigoPostal": "4019"
+            }
+          ]
+        },
+        {
+          "nombre": "Machiques de Perijá",
+          "capital": "Machiques",
+          "parroquias": [
+            {
+              "nombre": "Libertad",
+              "codigoPostal": "4021"
+            },
+            {
+              "nombre": "Bartolomé de las Casas",
+              "codigoPostal": "4021"
+            },
+            {
+              "nombre": "Río Negro",
+              "codigoPostal": "4021"
+            },
+            {
+              "nombre": "San José de Perijá",
+              "codigoPostal": "4021"
+            }
+          ]
+        },
+        {
+          "nombre": "Mara",
+          "capital": "San Rafael de El Moján",
+          "parroquias": [
+            {
+              "nombre": "San Rafael",
+              "codigoPostal": "4044"
+            },
+            {
+              "nombre": "La Sierrita",
+              "codigoPostal": "4044"
+            },
+            {
+              "nombre": "Las Parcelas",
+              "codigoPostal": "4044"
+            },
+            {
+              "nombre": "Luis de Vicente",
+              "codigoPostal": "4044"
+            },
+            {
+              "nombre": "Monseñor Marcos Sergio Godoy",
+              "codigoPostal": "4044"
+            },
+            {
+              "nombre": "Ricaurte",
+              "codigoPostal": "4044"
+            },
+            {
+              "nombre": "Tamare",
+              "codigoPostal": "4044"
+            }
+          ]
+        },
+        {
+          "nombre": "Maracaibo",
+          "capital": "Maracaibo",
+          "parroquias": [
+            {
+              "nombre": "Antonio Borjas Romero",
+              "codigoPostal": "4005"
+            },
+            {
+              "nombre": "Bolívar",
+              "codigoPostal": "4001"
+            },
+            {
+              "nombre": "Cacique Mara",
+              "codigoPostal": "4005"
+            },
+            {
+              "nombre": "Caracciolo Parra Pérez",
+              "codigoPostal": "4005"
+            },
+            {
+              "nombre": "Cecilio Acosta",
+              "codigoPostal": "4001"
+            },
+            {
+              "nombre": "Cristo de Aranza",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "Coquivacoa",
+              "codigoPostal": "4002"
+            },
+            {
+              "nombre": "Chiquinquirá",
+              "codigoPostal": "4001"
+            },
+            {
+              "nombre": "Francisco Eugenio Bustamante",
+              "codigoPostal": "4005"
+            },
+            {
+              "nombre": "Idelfonso Vásquez",
+              "codigoPostal": "4005"
+            },
+            {
+              "nombre": "Juana de Ávila",
+              "codigoPostal": "4002"
+            },
+            {
+              "nombre": "Luis Hurtado Higuera",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "Manuel Dagnino",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "Olegario Villalobos",
+              "codigoPostal": "4002"
+            },
+            {
+              "nombre": "Raúl Leoni",
+              "codigoPostal": "4005"
+            },
+            {
+              "nombre": "Santa Lucía",
+              "codigoPostal": "4001"
+            },
+            {
+              "nombre": "San Isidro",
+              "codigoPostal": "4005"
+            },
+            {
+              "nombre": "Venancio Pulgar",
+              "codigoPostal": "4005"
+            }
+          ]
+        },
+        {
+          "nombre": "Miranda",
+          "capital": "Los Puertos de Altagracia",
+          "parroquias": [
+            {
+              "nombre": "Altagracia",
+              "codigoPostal": "4036"
+            },
+            {
+              "nombre": "Faría",
+              "codigoPostal": "4036"
+            },
+            {
+              "nombre": "Ana María Campos",
+              "codigoPostal": "4036"
+            },
+            {
+              "nombre": "San Antonio",
+              "codigoPostal": "4036"
+            },
+            {
+              "nombre": "San José",
+              "codigoPostal": "4036"
+            }
+          ]
+        },
+        {
+          "nombre": "Rosario de Perijá",
+          "capital": "La Villa del Rosario",
+          "parroquias": [
+            {
+              "nombre": "El Rosario",
+              "codigoPostal": "4047"
+            },
+            {
+              "nombre": "Donaldo García",
+              "codigoPostal": "4047"
+            },
+            {
+              "nombre": "Sixto Zambrano",
+              "codigoPostal": "4047"
+            }
+          ]
+        },
+        {
+          "nombre": "San Francisco",
+          "capital": "San Francisco",
+          "parroquias": [
+            {
+              "nombre": "San Francisco",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "El Bajo",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "Domitila Flores",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "Francisco Ochoa",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "Los Cortijos",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "Marcial Hernández",
+              "codigoPostal": "4004"
+            },
+            {
+              "nombre": "José Domingo Rus",
+              "codigoPostal": "4004"
+            }
+          ]
+        },
+        {
+          "nombre": "Santa Rita",
+          "capital": "Santa Rita",
+          "parroquias": [
+            {
+              "nombre": "Santa Rita",
+              "codigoPostal": "4020"
+            },
+            {
+              "nombre": "El Mene",
+              "codigoPostal": "4020"
+            },
+            {
+              "nombre": "Pedro Lucas Urribarrí",
+              "codigoPostal": "4020"
+            },
+            {
+              "nombre": "José Cenobio Urribarrí",
+              "codigoPostal": "4020"
+            }
+          ]
+        },
+        {
+          "nombre": "Simón Bolívar",
+          "capital": "Tía Juana",
+          "parroquias": [
+            {
+              "nombre": "Manuel Manrique",
+              "codigoPostal": "4016"
+            },
+            {
+              "nombre": "Rafael María Baralt",
+              "codigoPostal": "4016"
+            },
+            {
+              "nombre": "Rafael Urdaneta",
+              "codigoPostal": "4016"
+            }
+          ]
+        },
+        {
+          "nombre": "Sucre",
+          "capital": "Bobures",
+          "parroquias": [
+            {
+              "nombre": "Bobures",
+              "codigoPostal": "5152"
+            },
+            {
+              "nombre": "Gibraltar",
+              "codigoPostal": "5152"
+            },
+            {
+              "nombre": "Heras",
+              "codigoPostal": "5152"
+            },
+            {
+              "nombre": "Monseñor Arturo Celestino Álvarez",
+              "codigoPostal": "5152"
+            },
+            {
+              "nombre": "Rómulo Gallegos",
+              "codigoPostal": "5152"
+            },
+            {
+              "nombre": "El Batey",
+              "codigoPostal": "5152"
+            }
+          ]
+        },
+        {
+          "nombre": "Valmore Rodríguez",
+          "capital": "Bachaquero",
+          "parroquias": [
+            {
+              "nombre": "La Victoria",
+              "codigoPostal": "4018"
+            },
+            {
+              "nombre": "Rafael Urdaneta",
+              "codigoPostal": "4018"
+            },
+            {
+              "nombre": "Raúl Cuenca",
+              "codigoPostal": "4018"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "estado": "Dependencias Federales",
+      "municipios": [
+        {
+          "nombre": "Territorio Insular Francisco de Miranda",
+          "capital": "Gran Roque",
+          "parroquias": [
+            {
+              "nombre": "Archipiélago Los Roques (Gran Roque y cayos adyacentes)",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Archipiélago Las Aves (Aves de Barlovento y Sotavento)",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Isla La Orchila",
+              "codigoPostal": "1010"
+            }
+          ]
+        },
+        {
+          "nombre": "Administración Directa del Ejecutivo Nacional",
+          "capital": "Caracas",
+          "parroquias": [
+            {
+              "nombre": "Archipiélago Los Monjes",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Archipiélago Los Frailes",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Archipiélago Los Hermanos",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Archipiélago Los Testigos",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Isla de Aves",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Isla de Patos",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Isla La Blanquilla",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Isla La Sola",
+              "codigoPostal": "1010"
+            },
+            {
+              "nombre": "Isla La Tortuga (y cayos adyacentes)",
+              "codigoPostal": "1010"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
