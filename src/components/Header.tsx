@@ -81,11 +81,12 @@ export function Header({
           <button
             type="button"
             onClick={onOpenAISettings}
-            title="Configurar API de IA y ver System Prompt"
-            className="inline-flex items-center gap-1.5 min-h-[44px] sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container text-[12px] font-semibold hover:opacity-90 transition-opacity duration-100 cursor-pointer"
+            title={`Motor IA: ${PROVIDER_LABELS[provider]}`}
+            aria-label={`Motor IA: ${PROVIDER_LABELS[provider]}`}
+            className="inline-flex items-center justify-center gap-1.5 min-w-[44px] min-h-[44px] sm:min-w-0 sm:min-h-[40px] px-2.5 sm:px-3 py-1.5 rounded-full bg-light-secondary-container text-light-on-secondary-container text-[12px] font-semibold hover:opacity-90 transition-opacity duration-100 cursor-pointer"
           >
             <Cpu className="w-4 h-4 shrink-0" aria-hidden="true" />
-            <span>{PROVIDER_LABELS[provider]}</span>
+            <span className="hidden sm:inline">{PROVIDER_LABELS[provider]}</span>
           </button>
 
           <button
