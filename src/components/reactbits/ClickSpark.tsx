@@ -120,6 +120,7 @@ export function ClickSpark({
     <div className={`relative ${className}`} onClick={handleClick}>
       <canvas
         ref={canvasRef}
+        aria-hidden="true"
         className="pointer-events-none absolute inset-0 z-40 h-full w-full"
       />
       {children}

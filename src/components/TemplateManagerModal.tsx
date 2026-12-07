@@ -299,40 +299,40 @@ export function TemplateManagerModal({
                         </p>
                       </div>
 
-                      <div className="flex items-center gap-1 shrink-0">
+                      <div className="flex items-center gap-1.5 shrink-0">
                         <button
                           type="button"
                           onClick={() => handleMoveField(index, -1)}
                           disabled={index === 0}
                           aria-label="Subir campo"
-                          className="w-8 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center disabled:opacity-40 cursor-pointer"
+                          className="w-10 h-10 sm:w-9 sm:h-9 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center disabled:opacity-40 cursor-pointer"
                         >
-                          <ArrowUp className="w-3.5 h-3.5" />
+                          <ArrowUp className="w-4 h-4" aria-hidden="true" />
                         </button>
                         <button
                           type="button"
                           onClick={() => handleMoveField(index, 1)}
                           disabled={index === selectedTemplate.fields.length - 1}
                           aria-label="Bajar campo"
-                          className="w-8 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center disabled:opacity-40 cursor-pointer"
+                          className="w-10 h-10 sm:w-9 sm:h-9 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center disabled:opacity-40 cursor-pointer"
                         >
-                          <ArrowDown className="w-3.5 h-3.5" />
+                          <ArrowDown className="w-4 h-4" aria-hidden="true" />
                         </button>
                         <button
                           type="button"
                           onClick={() => startEditingField(field)}
                           aria-label="Editar campo"
-                          className="w-8 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-secondary cursor-pointer"
+                          className="w-10 h-10 sm:w-9 sm:h-9 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-secondary cursor-pointer"
                         >
-                          <Pencil className="w-3.5 h-3.5" />
+                          <Pencil className="w-4 h-4" aria-hidden="true" />
                         </button>
                         <button
                           type="button"
                           onClick={() => handleDeleteField(field.id)}
                           aria-label="Eliminar campo"
-                          className="w-8 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-error cursor-pointer"
+                          className="w-10 h-10 sm:w-9 sm:h-9 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-error cursor-pointer"
                         >
-                          <Trash2 className="w-3.5 h-3.5" />
+                          <Trash2 className="w-4 h-4" aria-hidden="true" />
                         </button>
                       </div>
                     </div>

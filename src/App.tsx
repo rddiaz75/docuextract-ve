@@ -474,6 +474,7 @@ export function App() {
         <div className="max-w-6xl mx-auto px-4 py-2 flex items-center gap-2 overflow-x-auto">
           <button
             type="button"
+            aria-current={workflowStage === 'documents' ? 'step' : undefined}
             onClick={() => setWorkflowStage('documents')}
             className={`px-3 py-1.5 rounded-full text-[12px] font-headline font-semibold whitespace-nowrap cursor-pointer ${
               workflowStage === 'documents'
@@ -486,6 +487,7 @@ export function App() {
           <span className="text-light-outline text-[12px]">→</span>
           <button
             type="button"
+            aria-current={workflowStage === 'photos' ? 'step' : undefined}
             onClick={() => setWorkflowStage('photos')}
             className={`px-3 py-1.5 rounded-full text-[12px] font-headline font-semibold whitespace-nowrap cursor-pointer ${
               workflowStage === 'photos'

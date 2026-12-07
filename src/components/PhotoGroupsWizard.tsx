@@ -348,10 +348,10 @@ export function PhotoGroupsWizard({
                       <button
                         type="button"
                         onClick={() => onRemovePhoto(activeGroup.key, idx)}
-                        aria-label="Eliminar foto"
-                        className="p-1 text-light-error hover:bg-light-error-container/50 rounded cursor-pointer"
+                        aria-label={`Eliminar foto ${photo.name}`}
+                        className="inline-flex items-center justify-center w-11 h-11 text-light-error hover:bg-light-error-container/50 rounded-lg cursor-pointer shrink-0"
                       >
-                        <Trash2 className="w-3.5 h-3.5" />
+                        <Trash2 className="w-4 h-4" aria-hidden="true" />
                       </button>
                     </div>
                   ))}

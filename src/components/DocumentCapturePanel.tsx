@@ -394,14 +394,17 @@ export function DocumentCapturePanel({
                 return (
                   <div
                     key={doc.id}
-                    onClick={() => onSelectDoc(doc.id)}
-                    className={`flex items-center justify-between gap-2 px-3 py-2 rounded-lg border cursor-pointer transition-colors ${
+                    className={`flex items-center justify-between gap-2 px-2 py-1.5 rounded-lg border transition-colors ${
                       selected
                         ? 'bg-light-primary/10 border-light-primary'
                         : 'bg-light-surface-container-low border-light-outline-variant hover:bg-light-surface-container'
                     }`}
                   >
-                    <div className="min-w-0">
+                    <button
+                      type="button"
+                      onClick={() => onSelectDoc(doc.id)}
+                      className="flex-1 min-w-0 min-h-[44px] px-1.5 text-left cursor-pointer"
+                    >
                       <div className="flex items-center gap-1.5 flex-wrap">
                         <span className="font-headline text-[12px] font-bold text-light-on-surface">
                           {doc.detectedLabel}
@@ -420,17 +423,14 @@ export function DocumentCapturePanel({
                       <p className="font-mono text-[11px] text-light-on-surface-variant truncate">
                         {doc.filename}
                       </p>
-                    </div>
+                    </button>
                     <button
                       type="button"
-                      onClick={(e) => {
-                        e.stopPropagation();
-                        onRemoveDoc(doc.id);
-                      }}
-                      aria-label="Eliminar documento"
-                      className="p-1.5 text-light-error hover:bg-light-error-container/50 rounded-lg cursor-pointer shrink-0"
+                      onClick={() => onRemoveDoc(doc.id)}
+                      aria-label={`Eliminar ${doc.detectedLabel}`}
+                      className="inline-flex items-center justify-center w-11 h-11 text-light-error hover:bg-light-error-container/50 rounded-lg cursor-pointer shrink-0"
                     >
-                      <Trash2 className="w-4 h-4" />
+                      <Trash2 className="w-4 h-4" aria-hidden="true" />
                     </button>
                   </div>
                 );
@@ -446,16 +446,16 @@ export function DocumentCapturePanel({
               <span className="font-mono text-[11px] text-light-on-surface-variant truncate">
                 {activeDoc.filename}
               </span>
-              <div className="flex items-center gap-1 shrink-0">
+              <div className="flex items-center gap-2 shrink-0 flex-wrap">
                 {activeDoc.originalFile?.type.startsWith('image/') && (
                   <button
                     type="button"
                     onClick={() => setIsCropModalOpen(true)}
                     title="Recortar foto manualmente"
                     aria-label="Recortar foto"
-                    className="inline-flex items-center gap-1 px-2 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[11px] font-semibold text-light-primary hover:bg-light-surface-container-high cursor-pointer"
+                    className="inline-flex items-center gap-1.5 px-2.5 min-h-[44px] sm:min-h-[36px] rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[12px] font-semibold text-light-primary hover:bg-light-surface-container-high cursor-pointer"
                   >
-                    <Crop className="w-3.5 h-3.5" />
+                    <Crop className="w-3.5 h-3.5" aria-hidden="true" />
                     <span>Recortar</span>
                   </button>
                 )}
@@ -463,9 +463,9 @@ export function DocumentCapturePanel({
                   type="button"
                   onClick={() => setRotation((r) => (r + 90) % 360)}
                   aria-label="Rotar 90 grados"
-                  className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer"
+                  className="inline-flex items-center justify-center w-11 h-11 sm:w-9 sm:h-9 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer"
                 >
-                  <RotateCw className="w-3.5 h-3.5" />
+                  <RotateCw className="w-4 h-4" aria-hidden="true" />
                 </button>
                 <button
                   type="button"
@@ -473,9 +473,9 @@ export function DocumentCapturePanel({
                     setZoom((z) => Math.max(0.5, +(z - 0.25).toFixed(2)))
                   }
                   aria-label="Alejar zoom"
-                  className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer"
+                  className="inline-flex items-center justify-center w-11 h-11 sm:w-9 sm:h-9 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer"
                 >
-                  <ZoomOut className="w-3.5 h-3.5" />
+                  <ZoomOut className="w-4 h-4" aria-hidden="true" />
                 </button>
                 <button
                   type="button"
@@ -483,9 +483,9 @@ export function DocumentCapturePanel({
                     setZoom((z) => Math.min(2.5, +(z + 0.25).toFixed(2)))
                   }
                   aria-label="Acercar zoom"
-                  className="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer"
+                  className="inline-flex items-center justify-center w-11 h-11 sm:w-9 sm:h-9 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant cursor-pointer"
                 >
-                  <ZoomIn className="w-3.5 h-3.5" />
+                  <ZoomIn className="w-4 h-4" aria-hidden="true" />
                 </button>
               </div>
             </div>

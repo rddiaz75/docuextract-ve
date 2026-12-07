@@ -202,14 +202,21 @@ export function DynamicExtractionForm({
         )}
 
         {errorMessage && (
-          <div className="rounded-lg px-3 py-2.5 bg-light-error-container text-light-on-error-container flex items-start gap-2">
+          <div
+            role="alert"
+            className="rounded-lg px-3 py-2.5 bg-light-error-container text-light-on-error-container flex items-start gap-2"
+          >
             <AlertCircle className="w-4 h-4 mt-0.5 shrink-0" aria-hidden="true" />
             <span className="text-[13px] font-medium">{errorMessage}</span>
           </div>
         )}
 
         {statusMessage && !errorMessage && (
-          <div className="rounded-lg px-3 py-2.5 bg-light-secondary-container text-light-on-secondary-container flex flex-wrap items-center justify-between gap-2">
+          <div
+            role="status"
+            aria-live="polite"
+            className="rounded-lg px-3 py-2.5 bg-light-secondary-container text-light-on-secondary-container flex flex-wrap items-center justify-between gap-2"
+          >
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 shrink-0" aria-hidden="true" />
               <span className="text-[13px] font-medium">{statusMessage}</span>
