@@ -3,6 +3,7 @@ import { AIProvider } from '../types';
 
 interface HeaderProps {
   provider: AIProvider;
+  canClear: boolean;
   onOpenAISettings: () => void;
   onOpenTemplates: () => void;
   onClearAll: () => void;
@@ -16,6 +17,7 @@ const PROVIDER_LABELS: Record<AIProvider, string> = {
 
 export function Header({
   provider,
+  canClear,
   onOpenAISettings,
   onOpenTemplates,
   onClearAll,
@@ -32,7 +34,7 @@ export function Header({
               DocuExtract VE
             </h1>
             <p className="text-[12px] leading-[16px] text-light-on-surface-variant truncate">
-              Escáner IA · Cédula, RIF y Facturas
+              Escáner IA · Venezuela
             </p>
           </div>
         </div>
@@ -40,10 +42,15 @@ export function Header({
         <div className="flex items-center gap-2 shrink-0">
           <button
             type="button"
+            disabled={!canClear}
             onClick={onClearAll}
-            title="Limpiar expediente actual"
+            title={
+              canClear
+                ? 'Limpiar expediente actual'
+                : 'No hay datos para limpiar'
+            }
             aria-label="Limpiar expediente"
-            className="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-3 py-2 rounded-lg bg-light-surface-container-low text-light-error border border-light-outline-variant hover:bg-light-error-container/40 transition-colors duration-100 cursor-pointer"
+            className="inline-flex items-center justify-center gap-1.5 min-h-[40px] px-3 py-2 rounded-lg bg-light-surface-container-low text-light-error border border-light-outline-variant hover:bg-light-error-container/40 disabled:opacity-40 disabled:cursor-not-allowed transition-colors duration-100 cursor-pointer"
           >
             <Eraser className="w-4 h-4 shrink-0" aria-hidden="true" />
             <span className="hidden sm:inline text-[12px] font-semibold">

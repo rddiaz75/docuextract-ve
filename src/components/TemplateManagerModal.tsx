@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import {
   ArrowDown,
   ArrowUp,
@@ -44,6 +44,15 @@ export function TemplateManagerModal({
   const [editLabel, setEditLabel] = useState('');
   const [editType, setEditType] = useState<FieldType>('text');
   const [editInstruction, setEditInstruction] = useState('');
+
+  useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
 
   if (!isOpen) return null;
 
@@ -128,8 +137,12 @@ export function TemplateManagerModal({
       role="dialog"
       aria-modal="true"
       aria-label="Panel de Control de Plantillas y Campos"
+      onClick={onClose}
     >
-      <div className="w-full max-w-2xl max-h-[92vh] bg-light-surface-container-lowest rounded-t-2xl sm:rounded-xl border border-light-outline-variant flex flex-col overflow-hidden">
+      <div
+        className="w-full max-w-2xl max-h-[92vh] bg-light-surface-container-lowest rounded-t-2xl sm:rounded-xl border border-light-outline-variant flex flex-col overflow-hidden"
+        onClick={(e) => e.stopPropagation()}
+      >
         {/* Header */}
         <header className="px-4 py-3 border-b border-light-outline-variant flex items-center justify-between gap-2 bg-light-surface">
           <div>

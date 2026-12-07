@@ -173,15 +173,12 @@ export function DocumentCapturePanel({
         <header className="flex items-center justify-between gap-2">
           <div>
             <h2 className="font-headline text-[16px] font-semibold text-light-on-surface">
-              1. Documentos ({documents.length})
+              Documentos {documents.length > 0 ? `(${documents.length})` : ''}
             </h2>
             <p className="text-[12px] text-light-on-surface-variant">
-              Detecta RIF (foto → PDF), Cédula, Cuenta/Contacto o Constitutivo
+              RIF (foto → PDF), Cédula, Cuenta/Contacto o Constitutivo
             </p>
           </div>
-          <span className="px-2.5 py-1 rounded-full bg-light-surface-container text-light-on-surface-variant text-[11px] font-semibold">
-            Auto-IA
-          </span>
         </header>
 
         {/* Inputs ocultos */}
@@ -213,7 +210,7 @@ export function DocumentCapturePanel({
             type="button"
             disabled={isExtracting}
             onClick={() => mobileCameraRef.current?.click()}
-            className="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-3 rounded-lg bg-light-primary text-light-on-primary shadow-[inset_0_-2px_0_rgba(0,0,0,0.22)] hover:bg-light-primary-container active:translate-y-px transition-colors duration-100 cursor-pointer disabled:opacity-60"
+            className="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-3 rounded-lg bg-light-primary text-light-on-primary hover:bg-light-primary-container active:scale-[0.99] transition-all duration-100 cursor-pointer disabled:opacity-60"
           >
             <Camera className="w-5 h-5 shrink-0" aria-hidden="true" />
             <span className="font-headline text-[14px] font-semibold">
@@ -225,7 +222,7 @@ export function DocumentCapturePanel({
             type="button"
             disabled={isExtracting}
             onClick={openWebcam}
-            className="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-low text-light-on-surface border border-light-outline-variant shadow-[inset_0_-2px_0_rgba(0,0,0,0.08)] hover:bg-light-surface-container transition-colors duration-100 cursor-pointer disabled:opacity-60"
+            className="inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-3 rounded-lg bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container active:scale-[0.99] transition-all duration-100 cursor-pointer disabled:opacity-60"
           >
             <Video
               className="w-5 h-5 text-light-secondary shrink-0"
@@ -307,10 +304,10 @@ export function DocumentCapturePanel({
             aria-hidden="true"
           />
           <p className="font-headline text-[13px] font-semibold text-light-on-surface">
-            Subir o arrastrar documento
+            Subir o arrastrar archivo
           </p>
           <p className="text-[11px] text-light-on-surface-variant">
-            .JPG, .PNG, .WEBP o .PDF — Reconocimiento automático
+            JPG, PNG, WEBP o PDF
           </p>
         </div>
 
@@ -372,7 +369,7 @@ export function DocumentCapturePanel({
               <button
                 type="button"
                 onClick={onContinueToPhotos}
-                className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 rounded-lg bg-light-secondary text-light-on-secondary shadow-[inset_0_-2px_0_rgba(0,0,0,0.2)] text-[13px] font-semibold cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 rounded-lg bg-light-secondary text-light-on-secondary text-[13px] font-semibold hover:opacity-95 active:scale-[0.99] cursor-pointer"
               >
                 <span>Continuar a Fotos</span>
                 <ArrowRight className="w-4 h-4" />

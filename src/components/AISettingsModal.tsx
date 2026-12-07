@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Check, Copy, Eye, EyeOff, Save, X } from 'lucide-react';
 import { AIConfig, AIProvider, DocumentTemplate } from '../types';
 import { buildSystemPrompt } from '../services/systemPrompt';
@@ -26,6 +26,18 @@ export function AISettingsModal({
   );
   const [showKey, setShowKey] = useState(false);
   const [copiedPrompt, setCopiedPrompt] = useState(false);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    setProvider(config.provider);
+    setApiKey(config.apiKey);
+    setGoogleMapsApiKey(config.googleMapsApiKey || '');
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, config, onClose]);
 
   if (!isOpen) return null;
 
@@ -55,8 +67,12 @@ export function AISettingsModal({
       role="dialog"
       aria-modal="true"
       aria-label="Configuración de IA y System Prompt"
+      onClick={onClose}
     >
-      <div className="w-full max-w-2xl max-h-[92vh] bg-light-surface-container-lowest rounded-t-2xl sm:rounded-xl border border-light-outline-variant flex flex-col overflow-hidden">
+      <div
+        className="w-full max-w-2xl max-h-[92vh] bg-light-surface-container-lowest rounded-t-2xl sm:rounded-xl border border-light-outline-variant flex flex-col overflow-hidden"
+        onClick={(e) => e.stopPropagation()}
+      >
         <header className="px-4 py-3 border-b border-light-outline-variant flex items-center justify-between gap-2 bg-light-surface">
           <div>
             <h2 className="font-headline text-[18px] font-bold text-light-on-surface">

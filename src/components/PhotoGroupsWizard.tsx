@@ -224,7 +224,7 @@ export function PhotoGroupsWizard({
                 type="button"
                 disabled={isExporting}
                 onClick={onFinishAndDownload}
-                className="w-full inline-flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-lg bg-light-primary text-light-on-primary shadow-[inset_0_-2px_0_rgba(0,0,0,0.22)] font-headline text-[14px] font-semibold hover:bg-light-primary-container cursor-pointer disabled:opacity-60"
+                className="w-full inline-flex items-center justify-center gap-2 min-h-[50px] px-4 py-3 rounded-lg bg-light-primary text-light-on-primary font-headline text-[14px] font-semibold hover:bg-light-primary-container cursor-pointer disabled:opacity-60"
               >
                 {isExporting ? (
                   <>
@@ -313,7 +313,7 @@ export function PhotoGroupsWizard({
               <button
                 type="button"
                 onClick={() => cameraRef.current?.click()}
-                className="inline-flex items-center justify-center gap-2 min-h-[48px] px-3 py-2.5 rounded-lg bg-light-primary text-light-on-primary shadow-[inset_0_-2px_0_rgba(0,0,0,0.2)] font-headline text-[13px] font-semibold cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 min-h-[48px] px-3 py-2.5 rounded-lg bg-light-primary text-light-on-primary font-headline text-[13px] font-semibold hover:bg-light-primary-container cursor-pointer"
               >
                 <Camera className="w-4 h-4 shrink-0" />
                 <span>Tomar Foto</span>
@@ -382,7 +382,7 @@ export function PhotoGroupsWizard({
                       setAskAddMore(false);
                       onContinueGroup();
                     }}
-                    className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 rounded-lg bg-light-secondary text-light-on-secondary shadow-[inset_0_-2px_0_rgba(0,0,0,0.2)] text-[13px] font-semibold cursor-pointer disabled:opacity-60"
+                    className="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-3 py-2 rounded-lg bg-light-secondary text-light-on-secondary text-[13px] font-semibold hover:opacity-95 cursor-pointer disabled:opacity-60"
                   >
                     {isMerging ? (
                       <>

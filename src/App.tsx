@@ -435,10 +435,14 @@ export function App() {
     setModalTemplateId(DEFAULT_TEMPLATES[0].id);
   };
 
+  const canClear =
+    documents.length > 0 || photoGroups.some((g) => g.photos.length > 0);
+
   return (
     <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
       <Header
         provider={aiConfig.provider}
+        canClear={canClear}
         onOpenAISettings={() => setIsAIModalOpen(true)}
         onOpenTemplates={() => setIsTemplateModalOpen(true)}
         onClearAll={handleClearAll}

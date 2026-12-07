@@ -32,6 +32,15 @@ export function ImageCropModal({
   const [isApplying, setIsApplying] = useState(false);
 
   useEffect(() => {
+    if (!isOpen) return;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [isOpen, onClose]);
+
+  useEffect(() => {
     if (!isOpen || !file || !file.type.startsWith('image/')) {
       setPreviewUrl(null);
       return;
@@ -68,8 +77,12 @@ export function ImageCropModal({
       role="dialog"
       aria-modal="true"
       aria-label="Recortar foto del documento"
+      onClick={onClose}
     >
-      <div className="w-full max-w-xl max-h-[92vh] bg-light-surface-container-lowest rounded-t-2xl sm:rounded-xl border border-light-outline-variant flex flex-col overflow-hidden">
+      <div
+        className="w-full max-w-xl max-h-[92vh] bg-light-surface-container-lowest rounded-t-2xl sm:rounded-xl border border-light-outline-variant flex flex-col overflow-hidden"
+        onClick={(e) => e.stopPropagation()}
+      >
         <header className="px-4 py-3 border-b border-light-outline-variant flex items-center justify-between gap-2 bg-light-surface">
           <div className="flex items-center gap-2">
             <Crop className="w-4 h-4 text-light-primary" />

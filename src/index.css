@@ -62,5 +62,25 @@
     font-family: var(--font-body);
     background-color: var(--color-light-surface);
     color: var(--color-light-on-surface);
+    caret-color: var(--color-light-primary);
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--color-light-surface-container-low);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--color-light-outline-variant);
+    border-radius: 9999px;
   }
 }

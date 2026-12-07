@@ -141,10 +141,10 @@ export function DynamicExtractionForm({
         <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-light-outline-variant">
           <div>
             <h2 className="font-headline text-[16px] font-semibold text-light-on-surface">
-              3. Datos Extraídos y Archivos
+              Datos extraídos
             </h2>
             <p className="text-[12px] text-light-on-surface-variant">
-              Reconocimiento automático · Toca Copiar para pegar en otro sistema
+              Edita o copia cualquier campo al portapapeles
             </p>
           </div>
 
@@ -322,10 +322,7 @@ export function DynamicExtractionForm({
                   field.key.includes('telefono');
 
                 return (
-                  <div
-                    key={field.id}
-                    className="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3 flex flex-col gap-2"
-                  >
+                  <div key={field.id} className="flex flex-col gap-1">
                     <div className="flex items-center justify-between gap-2">
                       <label
                         htmlFor={`field-${field.id}`}
@@ -333,15 +330,11 @@ export function DynamicExtractionForm({
                       >
                         {field.label}
                       </label>
-
-                      <div className="flex items-center gap-1.5">
-                        {field.isInferred && (
-                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-secondary-container text-light-on-secondary-container text-[11px] font-semibold">
-                            <MapPin className="w-3 h-3" aria-hidden="true" />
-                            Inferido IA
-                          </span>
-                        )}
-                      </div>
+                      {field.isInferred && (
+                        <span className="text-[11px] font-medium text-light-secondary">
+                          Inferido
+                        </span>
+                      )}
                     </div>
 
                     <div className="flex flex-col sm:flex-row items-stretch gap-2">
@@ -353,8 +346,8 @@ export function DynamicExtractionForm({
                         onChange={(e) =>
                           onChangeValue(activeDoc.id, field.key, e.target.value)
                         }
-                        placeholder={`Sin dato — ${field.label}`}
-                        className={`flex-1 min-w-0 min-h-[44px] px-3 py-2 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[14px] text-light-on-surface placeholder:text-light-outline/70 focus:border-light-primary focus:outline-none ${
+                        placeholder={`Sin dato`}
+                        className={`flex-1 min-w-0 min-h-[44px] px-3 py-2 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-[14px] text-light-on-surface placeholder:text-light-outline/60 focus:border-light-primary focus:bg-light-surface-container-lowest focus:outline-none ${
                           useMono ? 'font-mono' : 'font-body'
                         }`}
                       />
@@ -362,10 +355,10 @@ export function DynamicExtractionForm({
                       <button
                         type="button"
                         onClick={() => handleCopyField(field.key, val)}
-                        className={`inline-flex items-center justify-center gap-1.5 min-h-[44px] sm:min-w-[116px] px-4 py-2 rounded-lg font-headline text-[13px] font-semibold shadow-[inset_0_-2px_0_rgba(0,0,0,0.12)] border transition-colors duration-100 cursor-pointer shrink-0 ${
+                        className={`inline-flex items-center justify-center gap-1.5 min-h-[44px] sm:min-w-[112px] px-4 py-2 rounded-lg font-headline text-[13px] font-semibold border transition-colors duration-100 cursor-pointer shrink-0 ${
                           isCopied
                             ? 'bg-success text-on-success border-success'
-                            : 'bg-light-surface-container-lowest text-light-on-surface border-light-outline-variant hover:bg-light-surface-container-high'
+                            : 'bg-light-surface-container-low text-light-on-surface border-light-outline-variant hover:bg-light-surface-container'
                         }`}
                       >
                         {isCopied ? (
@@ -393,7 +386,7 @@ export function DynamicExtractionForm({
               <button
                 type="button"
                 onClick={handleCopyAllText}
-                className={`inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-lg font-headline text-[13px] font-semibold shadow-[inset_0_-2px_0_rgba(0,0,0,0.2)] transition-colors duration-100 cursor-pointer ${
+                className={`inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-lg font-headline text-[13px] font-semibold transition-colors duration-100 cursor-pointer ${
                   globalFeedback === 'text'
                     ? 'bg-success text-on-success'
                     : 'bg-light-primary text-light-on-primary hover:bg-light-primary-container'
