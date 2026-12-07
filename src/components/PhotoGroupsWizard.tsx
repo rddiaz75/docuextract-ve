@@ -21,6 +21,8 @@ import {
   ExportResult,
   supportsDirectoryPicker,
 } from '../utils/expedienteExporter';
+import { SpotlightCard } from './reactbits/SpotlightCard';
+import { AnimatedContent } from './reactbits/AnimatedContent';
 
 interface PhotoGroupsWizardProps {
   groups: PhotoGroupState[];
@@ -92,7 +94,7 @@ export function PhotoGroupsWizard({
       aria-label="Subida de fotos por grupos"
       className="lg:col-span-5 flex flex-col gap-3"
     >
-      <article className="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-3.5">
+      <SpotlightCard className="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4">
         <header className="flex items-center justify-between gap-2">
           <div>
             <h2 className="font-headline text-[16px] font-semibold text-light-on-surface">
@@ -105,7 +107,7 @@ export function PhotoGroupsWizard({
           <button
             type="button"
             onClick={onBackToDocuments}
-            className="px-2.5 py-1.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-[12px] font-semibold text-light-on-surface hover:bg-light-surface-container cursor-pointer"
+            className="px-2.5 py-1.5 rounded-lg bg-light-surface-container-low border border-light-outline-variant text-[12px] font-semibold text-light-on-surface hover:bg-light-surface-container whitespace-nowrap shrink-0 cursor-pointer"
           >
             ← Documentos
           </button>
@@ -294,6 +296,7 @@ export function PhotoGroupsWizard({
             )}
           </div>
         ) : (
+          <AnimatedContent key={activeGroup.key} distance={10} durationMs={220}>
           <div className="rounded-xl bg-light-surface-container-low border border-light-outline-variant p-3 flex flex-col gap-3">
             <div className="flex items-center gap-2">
               <div className="w-9 h-9 rounded-lg bg-light-secondary-container text-light-on-secondary-container flex items-center justify-center shrink-0">
@@ -414,8 +417,9 @@ export function PhotoGroupsWizard({
               </button>
             )}
           </div>
+          </AnimatedContent>
         )}
-      </article>
+      </SpotlightCard>
     </section>
   );
 }

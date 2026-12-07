@@ -20,6 +20,8 @@ import {
 import { MOCK_SAMPLES } from '../data/mockSamples';
 import { CapturedDocItem, SampleDocument } from '../types';
 import { ImageCropModal } from './ImageCropModal';
+import { SpotlightCard } from './reactbits/SpotlightCard';
+import { AnimatedContent } from './reactbits/AnimatedContent';
 
 interface DocumentCapturePanelProps {
   documents: CapturedDocItem[];
@@ -169,7 +171,7 @@ export function DocumentCapturePanel({
       aria-label="Captura de documentos"
       className="lg:col-span-5 flex flex-col gap-3"
     >
-      <article className="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-3">
+      <SpotlightCard className="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4">
         <header className="flex items-center justify-between gap-2">
           <div>
             <h2 className="font-headline text-[16px] font-semibold text-light-on-surface">
@@ -347,7 +349,8 @@ export function DocumentCapturePanel({
 
         {/* Pregunta obligatoria tras agregar documento: ¿Agregar otro o Continuar? */}
         {askAddAnotherDoc && !isExtracting && documents.length > 0 && (
-          <div className="rounded-xl bg-light-secondary-container/40 border border-light-secondary/50 p-3 flex flex-col gap-2.5">
+          <AnimatedContent distance={10} durationMs={220}>
+            <div className="rounded-xl bg-light-secondary-container/40 border border-light-secondary/50 p-3 flex flex-col gap-2.5">
             <div className="flex items-center gap-2">
               <CheckCircle2 className="w-4 h-4 text-light-secondary shrink-0" />
               <p className="font-headline text-[13px] font-bold text-light-on-surface">
@@ -376,6 +379,7 @@ export function DocumentCapturePanel({
               </button>
             </div>
           </div>
+          </AnimatedContent>
         )}
 
         {/* Lista de documentos cargados */}
@@ -532,7 +536,7 @@ export function DocumentCapturePanel({
             </div>
           </div>
         )}
-      </article>
+      </SpotlightCard>
 
       <ImageCropModal
         isOpen={isCropModalOpen}

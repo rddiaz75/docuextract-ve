@@ -32,6 +32,8 @@ import {
 } from '../utils/venezuelaGeo';
 import { downloadFile } from '../utils/pdfUtils';
 import { buildGoogleMapsSearchUrl } from '../services/mapsEnricher';
+import { SpotlightCard } from './reactbits/SpotlightCard';
+import { AnimatedContent } from './reactbits/AnimatedContent';
 
 interface DynamicExtractionFormProps {
   templates: DocumentTemplate[];
@@ -137,7 +139,10 @@ export function DynamicExtractionForm({
       aria-label="Formulario de datos extraídos"
       className="lg:col-span-7 flex flex-col gap-3"
     >
-      <article className="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4 flex flex-col gap-4">
+      <SpotlightCard
+        spotlightColor="rgba(0, 106, 99, 0.08)"
+        className="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-4"
+      >
         <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-3 border-b border-light-outline-variant">
           <div>
             <h2 className="font-headline text-[16px] font-semibold text-light-on-surface">
@@ -309,6 +314,7 @@ export function DynamicExtractionForm({
           </div>
         ) : (
           <>
+            <AnimatedContent key={activeDoc.id} distance={10} durationMs={240}>
             <div className="flex flex-col gap-3">
               {activeTemplate.fields.map((field) => {
                 const val = values[field.key] ?? '';
@@ -381,6 +387,7 @@ export function DynamicExtractionForm({
                 );
               })}
             </div>
+            </AnimatedContent>
 
             <footer className="pt-3 border-t border-light-outline-variant grid grid-cols-1 sm:grid-cols-3 gap-2.5">
               <button
@@ -473,7 +480,7 @@ export function DynamicExtractionForm({
             </div>
           </div>
         )}
-      </article>
+      </SpotlightCard>
     </section>
   );
 }

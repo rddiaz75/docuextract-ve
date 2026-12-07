@@ -1,9 +1,11 @@
-import { Cpu, Eraser, ScanText, SlidersHorizontal } from 'lucide-react';
+import { Cpu, Eraser, Moon, ScanText, SlidersHorizontal, Sun } from 'lucide-react';
 import { AIProvider } from '../types';
 
 interface HeaderProps {
   provider: AIProvider;
   canClear: boolean;
+  theme: 'light' | 'dark';
+  onToggleTheme: () => void;
   onOpenAISettings: () => void;
   onOpenTemplates: () => void;
   onClearAll: () => void;
@@ -18,6 +20,8 @@ const PROVIDER_LABELS: Record<AIProvider, string> = {
 export function Header({
   provider,
   canClear,
+  theme,
+  onToggleTheme,
   onOpenAISettings,
   onOpenTemplates,
   onClearAll,
@@ -40,6 +44,22 @@ export function Header({
         </div>
 
         <div className="flex items-center gap-2 shrink-0">
+          <button
+            type="button"
+            onClick={onToggleTheme}
+            title={theme === 'dark' ? 'Cambiar a tema día' : 'Cambiar a tema noche'}
+            aria-label={
+              theme === 'dark' ? 'Cambiar a tema día' : 'Cambiar a tema noche'
+            }
+            className="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-light-surface-container-low text-light-on-surface border border-light-outline-variant hover:bg-light-surface-container transition-colors duration-100 cursor-pointer"
+          >
+            {theme === 'dark' ? (
+              <Sun className="w-4 h-4 text-warning" aria-hidden="true" />
+            ) : (
+              <Moon className="w-4 h-4 text-light-on-surface-variant" aria-hidden="true" />
+            )}
+          </button>
+
           <button
             type="button"
             disabled={!canClear}

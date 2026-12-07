@@ -84,3 +84,53 @@
     border-radius: 9999px;
   }
 }
+
+html.dark {
+  color-scheme: dark;
+
+  --color-success: #22C55E;
+  --color-on-success: #052E16;
+  --color-success-container: #14532D;
+  --color-on-success-container: #DCFCE7;
+
+  --color-warning: #F59E0B;
+  --color-on-warning: #451A03;
+  --color-warning-container: #78350F;
+  --color-on-warning-container: #FEF3C7;
+
+  --color-light-primary: #FFB4A4;
+  --color-light-on-primary: #640D00;
+  --color-light-primary-container: #B4432C;
+  --color-light-on-primary-container: #FFE2DC;
+
+  --color-light-secondary: #80D5CB;
+  --color-light-on-secondary: #003733;
+  --color-light-secondary-container: #007068;
+  --color-light-on-secondary-container: #9AF0E5;
+
+  --color-light-tertiary: #80D2EB;
+  --color-light-on-tertiary: #003641;
+  --color-light-tertiary-container: #007288;
+  --color-light-on-tertiary-container: #C1EFFF;
+
+  --color-light-error: #FFB4AB;
+  --color-light-on-error: #690005;
+  --color-light-error-container: #93000A;
+  --color-light-on-error-container: #FFDAD6;
+
+  --color-light-background: #131411;
+  --color-light-on-background: #E5E2DD;
+  --color-light-surface: #131411;
+  --color-light-surface-dim: #131411;
+  --color-light-surface-bright: #3A3936;
+  --color-light-surface-container-lowest: #0E0E0C;
+  --color-light-surface-container-low: #1C1C19;
+  --color-light-surface-container: #20201D;
+  --color-light-surface-container-high: #2A2A27;
+  --color-light-surface-container-highest: #353532;
+  --color-light-on-surface: #E5E2DD;
+  --color-light-surface-variant: #58423D;
+  --color-light-on-surface-variant: #DFC0B9;
+  --color-light-outline: #A68A85;
+  --color-light-outline-variant: #58423D;
+}

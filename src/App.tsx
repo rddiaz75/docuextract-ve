@@ -1,10 +1,11 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Header } from './components/Header';
 import { DocumentCapturePanel } from './components/DocumentCapturePanel';
 import { PhotoGroupsWizard } from './components/PhotoGroupsWizard';
 import { DynamicExtractionForm } from './components/DynamicExtractionForm';
 import { TemplateManagerModal } from './components/TemplateManagerModal';
 import { AISettingsModal } from './components/AISettingsModal';
+import { ClickSpark } from './components/reactbits/ClickSpark';
 import { DEFAULT_TEMPLATES } from './data/defaultTemplates';
 import { useLocalStorage } from './hooks/useLocalStorage';
 import {
@@ -79,6 +80,19 @@ export function App() {
     'docuextract_ve_ai_config_v1',
     DEFAULT_AI_CONFIG
   );
+  const [theme, setTheme] = useLocalStorage<'light' | 'dark'>(
+    'docuextract_ve_theme_v1',
+    'light'
+  );
+
+  useEffect(() => {
+    const root = document.documentElement;
+    root.classList.toggle('dark', theme === 'dark');
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) {
+      metaTheme.setAttribute('content', theme === 'dark' ? '#131411' : '#932C17');
+    }
+  }, [theme]);
 
   const [workflowStage, setWorkflowStage] = useState<'documents' | 'photos'>(
     'documents'
@@ -439,10 +453,17 @@ export function App() {
     documents.length > 0 || photoGroups.some((g) => g.photos.length > 0);
 
   return (
-    <div className="min-h-screen flex flex-col bg-light-surface text-light-on-surface">
+    <ClickSpark
+      sparkColor={theme === 'dark' ? '#FFB4A4' : '#932C17'}
+      className="min-h-screen flex flex-col bg-light-surface text-light-on-surface"
+    >
       <Header
         provider={aiConfig.provider}
         canClear={canClear}
+        theme={theme}
+        onToggleTheme={() =>
+          setTheme((prev) => (prev === 'dark' ? 'light' : 'dark'))
+        }
         onOpenAISettings={() => setIsAIModalOpen(true)}
         onOpenTemplates={() => setIsTemplateModalOpen(true)}
         onClearAll={handleClearAll}
@@ -549,7 +570,7 @@ export function App() {
         onClose={() => setIsAIModalOpen(false)}
         onSaveConfig={setAiConfig}
       />
-    </div>
+    </ClickSpark>
   );
 }
 
