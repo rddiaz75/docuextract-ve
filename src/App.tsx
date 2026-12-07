@@ -471,12 +471,12 @@ export function App() {
 
       {/* Barra de progreso del flujo */}
       <div className="bg-light-surface-container-low border-b border-light-outline-variant">
-        <div className="max-w-6xl mx-auto px-4 py-2 flex items-center gap-2 overflow-x-auto">
+        <div className="max-w-6xl mx-auto px-4 py-2 flex items-center gap-2">
           <button
             type="button"
             aria-current={workflowStage === 'documents' ? 'step' : undefined}
             onClick={() => setWorkflowStage('documents')}
-            className={`px-3 py-1.5 rounded-full text-[12px] font-headline font-semibold whitespace-nowrap cursor-pointer ${
+            className={`min-h-[38px] px-3 py-1.5 rounded-full text-[12px] font-headline font-semibold whitespace-nowrap cursor-pointer ${
               workflowStage === 'documents'
                 ? 'bg-light-primary text-light-on-primary'
                 : 'bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant'
@@ -484,18 +484,21 @@ export function App() {
           >
             1. Documentos ({documents.length})
           </button>
-          <span className="text-light-outline text-[12px]">→</span>
+          <span className="text-light-outline text-[12px]" aria-hidden="true">→</span>
           <button
             type="button"
             aria-current={workflowStage === 'photos' ? 'step' : undefined}
             onClick={() => setWorkflowStage('photos')}
-            className={`px-3 py-1.5 rounded-full text-[12px] font-headline font-semibold whitespace-nowrap cursor-pointer ${
+            className={`min-h-[38px] px-3 py-1.5 rounded-full text-[12px] font-headline font-semibold whitespace-nowrap cursor-pointer ${
               workflowStage === 'photos'
                 ? 'bg-light-primary text-light-on-primary'
                 : 'bg-light-surface-container-lowest text-light-on-surface border border-light-outline-variant'
             }`}
           >
-            2. Fotos: Fachada · Interna · Inventario
+            <span className="sm:hidden">2. Fotos (3 grupos)</span>
+            <span className="hidden sm:inline">
+              2. Fotos: Fachada · Interna · Inventario
+            </span>
           </button>
         </div>
       </div>

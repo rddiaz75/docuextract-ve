@@ -329,7 +329,7 @@ export function DocumentCapturePanel({
                   setZoom(1);
                   onAddSample(sample);
                 }}
-                className="px-2.5 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container text-light-on-surface text-[11px] font-semibold hover:bg-light-surface-container-high transition-colors cursor-pointer disabled:opacity-60"
+                className="min-h-[38px] px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container text-light-on-surface text-[12px] font-semibold hover:bg-light-surface-container-high transition-colors cursor-pointer disabled:opacity-60"
               >
                 + {sample.label}
               </button>

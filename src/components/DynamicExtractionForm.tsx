@@ -247,7 +247,7 @@ export function DynamicExtractionForm({
                   type="button"
                   disabled={isEnrichingMaps}
                   onClick={() => onEnrichWithMaps(activeDoc.id)}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[12px] font-semibold text-light-on-surface hover:bg-light-surface-container cursor-pointer disabled:opacity-60"
+                  className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[12px] font-semibold text-light-on-surface hover:bg-light-surface-container cursor-pointer disabled:opacity-60"
                 >
                   {isEnrichingMaps ? (
                     <Loader2 className="w-3.5 h-3.5 animate-spin" />
@@ -262,7 +262,7 @@ export function DynamicExtractionForm({
                   href={buildGoogleMapsSearchUrl(values.domicilio_fiscal)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[12px] font-semibold text-light-secondary hover:bg-light-surface-container"
+                  className="inline-flex items-center gap-1 min-h-[38px] px-3 py-1.5 rounded-lg bg-light-surface-container-lowest border border-light-outline-variant text-[12px] font-semibold text-light-secondary hover:bg-light-surface-container"
                 >
                   <span>Google Maps</span>
                   <ExternalLink className="w-3 h-3" />
@@ -272,7 +272,7 @@ export function DynamicExtractionForm({
                 <button
                   type="button"
                   onClick={() => downloadFile(activeDoc.pdfFile!)}
-                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-light-secondary text-light-on-secondary text-[12px] font-semibold cursor-pointer"
+                  className="inline-flex items-center gap-1.5 min-h-[38px] px-3 py-1.5 rounded-lg bg-light-secondary text-light-on-secondary text-[12px] font-semibold cursor-pointer"
                 >
                   <Download className="w-3.5 h-3.5" />
                   <span>Descargar RIF PDF</span>
