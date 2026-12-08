@@ -5,6 +5,7 @@ import { PhotoGroupsWizard } from './components/PhotoGroupsWizard';
 import { DynamicExtractionForm } from './components/DynamicExtractionForm';
 import { TemplateManagerModal } from './components/TemplateManagerModal';
 import { AISettingsModal } from './components/AISettingsModal';
+import { InstallAppBanner } from './components/InstallAppBanner';
 import { ClickSpark } from './components/reactbits/ClickSpark';
 import { DEFAULT_TEMPLATES } from './data/defaultTemplates';
 import { useLocalStorage } from './hooks/useLocalStorage';
@@ -468,6 +469,8 @@ export function App() {
         onOpenTemplates={() => setIsTemplateModalOpen(true)}
         onClearAll={handleClearAll}
       />
+
+      <InstallAppBanner />
 
       {/* Barra de progreso del flujo */}
       <div className="bg-light-surface-container-low border-b border-light-outline-variant">

@@ -1,18 +1,31 @@
 {
   "name": "DocuExtract VE — Escáner IA",
   "short_name": "DocuExtract VE",
-  "description": "Escáner móvil con IA para documentos venezolanos (RIF SENIAT, Cédula, Facturas) y división político-territorial oficial.",
+  "description": "Escáner móvil con IA para documentos venezolanos (RIF SENIAT, Cédula, Cuenta/Contacto, Constitutivo) y fotos de establecimiento.",
   "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "background_color": "#FCF9F4",
   "theme_color": "#932C17",
   "orientation": "portrait-primary",
   "icons": [
     {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
       "src": "/icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "purpose": "any"
     }
   ]
 }
